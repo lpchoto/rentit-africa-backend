@@ -1,0 +1,2727 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rent It Africa Rentals - Rent Trucks, Trailers & Machinery in Harare</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+        }
+        .category-card:hover {
+            transform: translateY(-5px);
+            transition: transform 0.3s ease;
+        }
+        .equipment-card {
+            transition: all 0.3s ease;
+        }
+        .equipment-card:hover {
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .smooth-scroll {
+            scroll-behavior: smooth;
+        }
+        .hidden {
+            display: none;
+        }
+        .premium-equipment-card {
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        .premium-equipment-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #f59e0b, #fbbf24);
+        }
+        .new-arrival-card {
+            transition: transform 0.3s ease;
+        }
+        .new-arrival-card:hover {
+            transform: translateY(-5px);
+        }
+        .load-row:hover {
+            background-color: #f9fafb;
+        }
+    </style>
+</head>
+<body class="gradient-bg smooth-scroll">
+
+    <!-- Header -->
+    <header class="bg-white border-b shadow-sm sticky top-0 z-10">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center">
+                <div class="w-10 h-10 bg-green-600 rounded-full flex items-center justify-center mr-3">
+                    <span class="text-white font-bold">RIAfri</span>
+                </div>
+                <h1 class="text-xl font-bold text-gray-800">Rent It Africa</h1>
+            </div>
+            
+            <!-- Updated Navigation - LOADS FIRST -->
+            <nav class="hidden md:flex space-x-6">
+                <a href="#available-loads" class="text-gray-600 hover:text-green-600 font-medium">📦 Find Loads</a>
+                <a href="#categories" class="text-gray-600 hover:text-green-600">Browse Equipment</a>
+                <a href="#owner-registration" class="text-gray-600 hover:text-green-600">Register Owner</a>
+                <a href="#technician-registration" class="text-gray-600 hover:text-green-600">Register Technician</a>
+                <a href="#list-equipment-form" class="text-gray-600 hover:text-green-600">List Equipment</a>
+                <a href="#return-loads-form" class="text-gray-600 hover:text-green-600">Post Load</a>
+                <a href="#how-it-works" class="text-gray-600 hover:text-green-600">How It Works</a>
+                <a href="#about" class="text-gray-600 hover:text-green-600">About</a>
+            </nav>
+            
+            <!-- Scrolls to List Your Equipment form -->
+            <a href="#list-equipment-form" class="px-4 py-2 bg-green-600 text-white rounded-lg hover:bg-green-700 transition flex items-center">
+                <i class="fas fa-plus-circle mr-2"></i> List Your Equipment
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero - UPDATED TO MENTION LOADS FIRST -->
+    <section class="max-w-6xl mx-auto px-4 py-12 text-center">
+        <h1 class="text-4xl md:text-5xl font-bold text-gray-800 mb-6">Find Loads for Empty Trucks & Rent Equipment in Harare</h1>
+        <p class="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">Find cargo for your empty trucks. Browse verified equipment. Connect directly with owners.</p>
+
+        <!-- Simple Search Bar -->
+        <div class="max-w-2xl mx-auto mb-8">
+            <div class="relative">
+                <input type="text" id="searchInput" placeholder="Search for loads or equipment (e.g., Harare-Bulawayo load, tipper truck)" 
+                       class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-green-500">
+                <button id="searchButton" class="absolute right-2 top-2 px-4 py-1 bg-green-600 text-white rounded-lg hover:bg-green-700 transition">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+            <p class="text-sm text-gray-500 mt-2">Search by load route, equipment name, or location</p>
+        </div>
+
+        <!-- Action Buttons - LOADS FIRST -->
+        <div class="flex flex-col sm:flex-row justify-center gap-4">
+            <a href="#available-loads" class="px-6 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition font-medium">
+                <i class="fas fa-truck-loading mr-2"></i> Find Loads
+            </a>
+            <a href="#categories" class="px-6 py-3 bg-green-600 text-white rounded-lg hover:bg-green-700 transition font-medium">
+                <i class="fas fa-search mr-2"></i> Browse Equipment
+            </a>
+            <a href="https://wa.me/27603633562?text=Hello%20RentIt%20Africa" 
+               class="px-6 py-3 bg-green-500 text-white rounded-lg hover:bg-green-600 transition font-medium">
+                <i class="fab fa-whatsapp mr-2"></i> WhatsApp Us
+            </a>
+            <a href="https://www.facebook.com/profile.php?id=61568504405153" 
+               class="px-6 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition font-medium">
+                <i class="fab fa-facebook mr-2"></i> Facebook Page
+            </a>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="max-w-6xl mx-auto px-4 py-12 bg-white rounded-xl shadow-sm my-8">
+        <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">How It Works</h2>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="text-center">
+                <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-search text-green-600 text-xl"></i>
+                </div>
+                <h3 class="text-xl font-semibold mb-2">1. Browse Loads & Equipment</h3>
+                <p class="text-gray-600">Find loads for your empty truck or equipment you need to rent.</p>
+            </div>
+            <div class="text-center">
+                <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-comment text-green-600 text-xl"></i>
+                </div>
+                <h3 class="text-xl font-semibold mb-2">2. Contact Directly</h3>
+                <p class="text-gray-600">Connect via WhatsApp or Facebook to discuss details and rates.</p>
+            </div>
+            <div class="text-center">
+                <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-handshake text-green-600 text-xl"></i>
+                </div>
+                <h3 class="text-xl font-semibold mb-2">3. Transport or Rent</h3>
+                <p class="text-gray-600">Agree on terms and get moving with your load or equipment.</p>
+            </div>
+        </div>
+        
+        <div class="text-center mt-8">
+            <p class="text-gray-600 mb-4">Connect with us on social media for updates</p>
+            <div class="flex justify-center space-x-4">
+                <a href="https://wa.me/27603633562" class="w-12 h-12 bg-green-500 rounded-full flex items-center justify-center hover:bg-green-600 transition">
+                    <i class="fab fa-whatsapp text-white text-xl"></i>
+                </a>
+                <a href="https://www.facebook.com/profile.php?id=61568504405153" class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center hover:bg-blue-700 transition">
+                    <i class="fab fa-facebook-f text-white text-xl"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section id="categories" class="max-w-6xl mx-auto px-4 py-12">
+        <h2 class="text-3xl font-bold text-center text-gray-800 mb-2">Equipment Categories</h2>
+        <p class="text-center text-gray-600 mb-8">Find the right equipment for your needs</p>
+        
+        <div class="grid md:grid-cols-3 gap-6">
+            <div class="category-card bg-white border rounded-xl overflow-hidden shadow-sm">
+                <img src="trucks.jpg" alt="Trucks" class="w-full h-40 object-cover">
+                <div class="p-6">
+                    <h3 class="font-semibold text-lg mb-2"><i class="fas fa-truck mr-2 text-green-600"></i> Trucks (3t+)</h3>
+                    <p class="text-gray-600 mb-4">Tipper trucks, flatbeds, refrigerated trucks for all your transport needs.</p>
+                    <a href="#" class="text-green-600 font-medium hover:text-green-700">Browse Trucks →</a>
+                </div>
+            </div>
+
+            <div class="category-card bg-white border rounded-xl overflow-hidden shadow-sm">
+                <img src="Trailers.jpg" alt="Trailers" class="w-full h-40 object-cover">
+                <div class="p-6">
+                    <h3 class="font-semibold text-lg mb-2"><i class="fas fa-trailer mr-2 text-green-600"></i> Trailers</h3>
+                    <p class="text-gray-600 mb-4">Luggage trailers, caravans, to different sized specialized truck trailers for various purposes.</p>
+                    <a href="#" class="text-green-600 font-medium hover:text-green-700">Browse Trailers →</a>
+                </div>
+            </div>
+
+            <div class="category-card bg-white border rounded-xl overflow-hidden shadow-sm">
+                <img src="construction.jpg" alt="Construction" class="w-full h-40 object-cover">
+                <div class="p-6">
+                    <h3 class="font-semibold text-lg mb-2"><i class="fas fa-hard-hat mr-2 text-green-600"></i> Construction</h3>
+                    <p class="text-gray-600 mb-4">Forklifts, generators, TLBs, jackhammers/breakers, concrete mixers, loaders, graders, compressors, cranes for construction projects.</p>
+                    <a href="#" class="text-green-600 font-medium hover:text-green-700">Browse Construction →</a>
+                </div>
+            </div>
+
+            <div class="category-card bg-white border rounded-xl overflow-hidden shadow-sm">
+                <img src="miningequip.jpg" alt="Mining" class="w-full h-40 object-cover">
+                <div class="p-6">
+                    <h3 class="font-semibold text-lg mb-2"><i class="fas fa-mountain mr-2 text-green-600"></i> Mining</h3>
+                    <p class="text-gray-600 mb-4">Drills, excavators, dump trucks, crushers, screens, wash plants, conveyors, pumps for mining operations.</p>
+                    <a href="#" class="text-green-600 font-medium hover:text-green-700">Browse Mining →</a>
+                </div>
+            </div>
+
+            <div class="category-card bg-white border rounded-xl overflow-hidden shadow-sm">
+                <img src="agricequip.jpg" alt="Agriculture" class="w-full h-40 object-cover">
+                <div class="p-6">
+                    <h3 class="font-semibold text-lg mb-2"><i class="fas fa-tractor mr-2 text-green-600"></i> Agriculture</h3>
+                    <p class="text-gray-600 mb-4">Tractors, harvesters, ploughs, potato pickers, cotton harvesters, boom sprayers, knapsack sprayers, planters, irrigation kits for farming needs.</p>
+                    <a href="#" class="text-green-600 font-medium hover:text-green-700">Browse Agriculture →</a>
+                </div>
+            </div>
+
+            <div class="category-card bg-white border rounded-xl overflow-hidden shadow-sm">
+                <img src="caravan.jpg" alt="Recreational Accessories" class="w-full h-40 object-cover">
+                <div class="p-6">
+                    <h3 class="font-semibold text-lg mb-2"><i class="fas fa-umbrella-beach mr-2 text-green-600"></i> Recreational Accessories</h3>
+                    <p class="text-gray-600 mb-4">Caravans, luggage trailers, boats, houseboats, canopies, tents, StarLink kits, quad bikes, mountain bikes, hiking gear, and other accessories for recreational purposes.</p>
+                    <a href="#" class="text-green-600 font-medium hover:text-green-700">Browse Recreational Accessories →</a>
+                </div>
+            </div>
+
+            <!-- Return Loads card links to form -->
+            <a href="#return-loads-form" class="category-card block bg-white border rounded-xl overflow-hidden shadow-sm hover:shadow-md transition">
+                <img src="returnloads.jpg" alt="Return Loads" class="w-full h-40 object-cover">
+                <div class="p-6">
+                    <h3 class="font-semibold text-lg mb-2"><i class="fas fa-exchange-alt mr-2 text-green-600"></i> Return Loads</h3>
+                    <p class="text-gray-600">Truckers with empty loads can post routes. Shippers can list loads needing transport.</p>
+                    <span class="inline-block mt-2 text-green-600 font-medium">Post Load →</span>
+                </div>
+            </a>
+            
+            <!-- Find Loads card -->
+            <a href="#available-loads" class="category-card block bg-white border rounded-xl overflow-hidden shadow-sm hover:shadow-md transition">
+                <img src="available-loads.jpg" alt="Available Loads" class="w-full h-40 object-cover">
+                <div class="p-6">
+                    <h3 class="font-semibold text-lg mb-2"><i class="fas fa-boxes mr-2 text-green-600"></i> Find Loads</h3>
+                    <p class="text-gray-600">Transporters find cargo for empty trucks. Browse available loads by route and type.</p>
+                    <span class="inline-block mt-2 text-green-600 font-medium">Browse Loads →</span>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- AVAILABLE LOADS SECTION - MOVED TO HERE (AFTER CATEGORIES) -->
+    <section id="available-loads" class="max-w-6xl mx-auto px-4 py-12">
+        <h2 class="text-3xl font-bold text-center text-gray-800 mb-2">📦 Available Loads</h2>
+        <p class="text-center text-gray-600 mb-8">Find cargo for your empty trucks. Rates shown upfront. Updated daily.</p>
+        
+        <!-- Market Rate Guidance Box -->
+        <div class="bg-yellow-50 border border-yellow-200 rounded-lg p-6 mb-8 max-w-4xl mx-auto">
+            <div class="flex items-start">
+                <i class="fas fa-info-circle text-yellow-600 mt-1 mr-4 text-2xl"></i>
+                <div>
+                    <h4 class="font-bold text-yellow-800 text-lg mb-3">Market Rate Guidance</h4>
+                    <p class="text-yellow-700 mb-4">Rates shown upfront to limit unnecessary enquiries. Below are typical market rates:</p>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                        <div class="bg-white p-3 rounded-lg border text-center">
+                            <p class="text-xs text-gray-500">Harare → Bulawayo</p>
+                            <p class="font-bold text-green-700 text-lg">$1,200 - $1,500</p>
+                            <p class="text-xs text-gray-500">~450 km</p>
+                        </div>
+                        <div class="bg-white p-3 rounded-lg border text-center">
+                            <p class="text-xs text-gray-500">Chinhoyi → Harare</p>
+                            <p class="font-bold text-green-700 text-lg">$700 - $900</p>
+                            <p class="text-xs text-gray-500">~120 km</p>
+                        </div>
+                        <div class="bg-white p-3 rounded-lg border text-center">
+                            <p class="text-xs text-gray-500">Mutare → Harare</p>
+                            <p class="font-bold text-green-700 text-lg">$800 - $1,100</p>
+                            <p class="text-xs text-gray-500">~260 km</p>
+                        </div>
+                        <div class="bg-white p-3 rounded-lg border text-center">
+                            <p class="text-xs text-gray-500">Beitbridge → Harare</p>
+                            <p class="font-bold text-green-700 text-lg">$1,800 - $2,200</p>
+                            <p class="text-xs text-gray-500">~580 km</p>
+                        </div>
+                    </div>
+                    <p class="text-sm text-yellow-600 mt-4">All rates in USD. Contact shipper only if rate is acceptable.</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Load Map Overview -->
+        <div class="bg-white border rounded-xl p-6 mb-8 shadow-sm">
+            <h3 class="font-semibold text-lg mb-4">🗺️ Load Routes Map</h3>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="md:col-span-2">
+                    <!-- Simple route visualization -->
+                    <div class="border rounded-lg p-6 bg-gray-50 text-center">
+                        <div class="relative h-48">
+                            <!-- This would be a real map in production -->
+                            <div class="absolute top-4 left-6 w-4 h-4 bg-red-500 rounded-full"></div>
+                            <div class="absolute top-12 left-1/4 w-4 h-4 bg-blue-500 rounded-full"></div>
+                            <div class="absolute top-24 right-1/4 w-4 h-4 bg-green-500 rounded-full"></div>
+                            <div class="absolute bottom-8 right-12 w-4 h-4 bg-yellow-500 rounded-full"></div>
+                            
+                            <!-- Connecting lines -->
+                            <div class="absolute top-6 left-8 w-1/4 h-1 bg-gray-400 transform rotate-12"></div>
+                            <div class="absolute top-14 left-1/4 w-1/4 h-1 bg-gray-400 transform -rotate-6"></div>
+                            <div class="absolute top-26 right-1/4 w-1/4 h-1 bg-gray-400 transform rotate-3"></div>
+                            
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <i class="fas fa-map-marked-alt text-gray-300 text-5xl"></i>
+                            </div>
+                        </div>
+                        <p class="text-gray-500 mt-4">Interactive map showing available load routes</p>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-medium mb-3">Top Routes</h4>
+                    <div class="space-y-3">
+                        <div class="flex justify-between">
+                            <span class="text-gray-700">Harare → Bulawayo</span>
+                            <span class="font-medium">8 loads</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-700">Chinhoyi → Harare</span>
+                            <span class="font-medium">5 loads</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-700">Mutare → Harare</span>
+                            <span class="font-medium">4 loads</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-700">Beitbridge → Harare</span>
+                            <span class="font-medium">3 loads</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-700">Gweru → Bulawayo</span>
+                            <span class="font-medium">3 loads</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Load Filters -->
+        <div class="bg-white border rounded-xl p-6 mb-8 shadow-sm">
+            <h3 class="font-semibold text-lg mb-4">Filter Loads</h3>
+            <div class="grid md:grid-cols-4 gap-4">
+                <div>
+                    <label class="block mb-2 text-sm font-medium text-gray-700">From (Origin)</label>
+                    <input type="text" id="filterOrigin" class="w-full border rounded-lg p-3" placeholder="e.g., Harare">
+                </div>
+                <div>
+                    <label class="block mb-2 text-sm font-medium text-gray-700">To (Destination)</label>
+                    <input type="text" id="filterDestination" class="w-full border rounded-lg p-3" placeholder="e.g., Bulawayo">
+                </div>
+                <div>
+                    <label class="block mb-2 text-sm font-medium text-gray-700">Load Type</label>
+                    <select id="filterLoadType" class="w-full border rounded-lg p-3">
+                        <option value="">All Types</option>
+                        <option value="General Freight">General Freight</option>
+                        <option value="Construction Materials">Construction Materials</option>
+                        <option value="Agricultural">Agricultural</option>
+                        <option value="Mining">Mining</option>
+                        <option value="Perishable">Perishable</option>
+                        <option value="Dangerous Goods">Dangerous Goods</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block mb-2 text-sm font-medium text-gray-700">Date Range</label>
+                    <select id="filterDate" class="w-full border rounded-lg p-3">
+                        <option value="all">Any Date</option>
+                        <option value="today">Today</option>
+                        <option value="tomorrow">Tomorrow</option>
+                        <option value="this_week">This Week</option>
+                        <option value="next_week">Next Week</option>
+                    </select>
+                </div>
+            </div>
+            <button id="applyFilters" class="mt-4 px-6 py-2 bg-green-600 text-white rounded-lg hover:bg-green-700 transition">
+                Apply Filters
+            </button>
+            <button id="clearFilters" class="mt-4 ml-2 px-6 py-2 bg-gray-200 text-gray-700 rounded-lg hover:bg-gray-300 transition">
+                Clear
+            </button>
+        </div>
+        
+        <!-- Available Loads Table/Grid -->
+        <div class="overflow-x-auto bg-white border rounded-xl shadow-sm">
+            <table class="w-full">
+                <thead class="bg-gray-50">
+                    <tr>
+                        <th class="p-4 text-left font-medium text-gray-700">Load Details</th>
+                        <th class="p-4 text-left font-medium text-gray-700">Route</th>
+                        <th class="p-4 text-left font-medium text-gray-700">Truck Required</th>
+                        <th class="p-4 text-left font-medium text-gray-700">Rate (USD)</th>
+                        <th class="p-4 text-left font-medium text-gray-700">Action</th>
+                    </tr>
+                </thead>
+                <tbody id="loadsContainer">
+                    <!-- Load 1 -->
+                    <tr class="border-t load-row">
+                        <td class="p-4">
+                            <div class="font-medium">Maize (50 tons)</div>
+                            <div class="text-sm text-gray-600">General Freight • Palletized</div>
+                            <div class="text-sm text-gray-500">Load Date: Tomorrow</div>
+                        </td>
+                        <td class="p-4">
+                            <div class="font-medium">Harare → Bulawayo</div>
+                            <div class="text-sm text-gray-600">~450 km</div>
+                            <div class="text-xs text-green-600">Direct Route</div>
+                        </td>
+                        <td class="p-4">
+                            <div class="font-medium">Side Tipper</div>
+                            <div class="text-sm text-gray-600">30-40 ton capacity</div>
+                            <div class="text-xs text-blue-600">Tarpaulin required</div>
+                        </td>
+                        <td class="p-4">
+                            <div class="font-bold text-green-700 text-lg">$1,200</div>
+                            <div class="text-sm text-gray-600">$2.67/km • Fixed price</div>
+                        </td>
+                        <td class="p-4">
+                            <a href="https://wa.me/27603633562?text=I'm interested in the Harare-Bulawayo maize load" 
+                               class="px-4 py-2 bg-green-500 text-white rounded-lg hover:bg-green-600 transition text-sm mr-2">
+                                <i class="fab fa-whatsapp mr-1"></i> WhatsApp
+                            </a>
+                            <a href="https://www.facebook.com/profile.php?id=61568504405153" 
+                               class="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition text-sm">
+                                <i class="fab fa-facebook mr-1"></i> Facebook
+                            </a>
+                        </td>
+                    </tr>
+                    
+                    <!-- Load 2 -->
+                    <tr class="border-t load-row">
+                        <td class="p-4">
+                            <div class="font-medium">Cement Bags (25 tons)</div>
+                            <div class="text-sm text-gray-600">Construction Materials</div>
+                            <div class="text-sm text-gray-500">Load Date: Today</div>
+                        </td>
+                        <td class="p-4">
+                            <div class="font-medium">Chinhoyi → Harare</div>
+                            <div class="text-sm text-gray-600">~120 km</div>
+                            <div class="text-xs text-green-600">Urgent Load</div>
+                        </td>
+                        <td class="p-4">
+                            <div class="font-medium">Flatbed Truck</div>
+                            <div class="text-sm text-gray-600">20-30 ton capacity</div>
+                            <div class="text-xs text-blue-600">Strapping required</div>
+                        </td>
+                        <td class="p-4">
+                            <div class="font-bold text-green-700 text-lg">$750</div>
+                            <div class="text-sm text-gray-600">$6.25/km • Fixed price</div>
+                        </td>
+                        <td class="p-4">
+                            <a href="https://wa.me/27603633562?text=I'm interested in the Chinhoyi-Harare cement load" 
+                               class="px-4 py-2 bg-green-500 text-white rounded-lg hover:bg-green-600 transition text-sm mr-2">
+                                <i class="fab fa-whatsapp mr-1"></i> WhatsApp
+                            </a>
+                            <a href="https://www.facebook.com/profile.php?id=61568504405153" 
+                               class="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition text-sm">
+                                <i class="fab fa-facebook mr-1"></i> Facebook
+                            </a>
+                        </td>
+                    </tr>
+                    
+                    <!-- Load 3 -->
+                    <tr class="border-t load-row">
+                        <td class="p-4">
+                            <div class="font-medium">Timber (15 tons)</div>
+                            <div class="text-sm text-gray-600">Construction Materials</div>
+                            <div class="text-sm text-gray-500">Load Date: Next Week</div>
+                        </td>
+                        <td class="p-4">
+                            <div class="font-medium">Mutare → Gweru</div>
+                            <div class="text-sm text-gray-600">~550 km</div>
+                            <div class="text-xs text-orange-600">Multiple Drops</div>
+                        </td>
+                        <td class="p-4">
+                            <div class="font-medium">Flatbed/Curtainsider</div>
+                            <div class="text-sm text-gray-600">15-20 ton capacity</div>
+                            <div class="text-xs text-blue-600">Weather protection</div>
+                        </td>
+                        <td class="p-4">
+                            <div class="font-bold text-green-700 text-lg">$1,500</div>
+                            <div class="text-sm text-gray-600">$2.73/km • Multi-drop</div>
+                        </td>
+                        <td class="p-4">
+                            <a href="https://wa.me/27603633562?text=I'm interested in the Mutare-Gweru timber load" 
+                               class="px-4 py-2 bg-green-500 text-white rounded-lg hover:bg-green-600 transition text-sm mr-2">
+                                <i class="fab fa-whatsapp mr-1"></i> WhatsApp
+                            </a>
+                            <a href="https://www.facebook.com/profile.php?id=61568504405153" 
+                               class="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition text-sm">
+                                <i class="fab fa-facebook mr-1"></i> Facebook
+                            </a>
+                        </td>
+                    </tr>
+                    
+                    <!-- Load 4 -->
+                    <tr class="border-t load-row">
+                        <td class="p-4">
+                            <div class="font-medium">Fertilizer (35 tons)</div>
+                            <div class="text-sm text-gray-600">Agricultural • Bulk</div>
+                            <div class="text-sm text-gray-500">Load Date: This Week</div>
+                        </td>
+                        <td class="p-4">
+                            <div class="font-medium">Beitbridge → Harare</div>
+                            <div class="text-sm text-gray-600">~580 km</div>
+                            <div class="text-xs text-green-600">Border Load</div>
+                        </td>
+                        <td class="p-4">
+                            <div class="font-medium">Tipper/Tanker</div>
+                            <div class="text-sm text-gray-600">30-40 ton capacity</div>
+                            <div class="text-xs text-blue-600">Bulk compatible</div>
+                        </td>
+                        <td class="p-4">
+                            <div class="font-bold text-green-700 text-lg">$2,200</div>
+                            <div class="text-sm text-gray-600">$3.79/km • Cross-border</div>
+                        </td>
+                        <td class="p-4">
+                            <a href="https://wa.me/27603633562?text=I'm interested in the Beitbridge-Harare fertilizer load" 
+                               class="px-4 py-2 bg-green-500 text-white rounded-lg hover:bg-green-600 transition text-sm mr-2">
+                                <i class="fab fa-whatsapp mr-1"></i> WhatsApp
+                            </a>
+                            <a href="https://www.facebook.com/profile.php?id=61568504405153" 
+                               class="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition text-sm">
+                                <i class="fab fa-facebook mr-1"></i> Facebook
+                            </a>
+                        </td>
+                    </tr>
+                    
+                    <!-- Load 5 -->
+                    <tr class="border-t load-row">
+                        <td class="p-4">
+                            <div class="font-medium">Mining Equipment</div>
+                            <div class="text-sm text-gray-600">Oversized Load • Special</div>
+                            <div class="text-sm text-gray-500">Load Date: By Appointment</div>
+                        </td>
+                        <td class="p-4">
+                            <div class="font-medium">Harare → Hwange</div>
+                            <div class="text-sm text-gray-600">~700 km</div>
+                            <div class="text-xs text-red-600">Escort Required</div>
+                        </td>
+                        <td class="p-4">
+                            <div class="font-medium">Lowbed Trailer</div>
+                            <div class="text-sm text-gray-600">100+ ton capacity</div>
+                            <div class="text-xs text-blue-600">Special permit needed</div>
+                        </td>
+                        <td class="p-4">
+                            <div class="font-bold text-green-700 text-lg">$5,000+</div>
+                            <div class="text-sm text-gray-600">Negotiable • Quote required</div>
+                        </td>
+                        <td class="p-4">
+                            <a href="https://wa.me/27603633562?text=I'm interested in the Harare-Hwange mining equipment load" 
+                               class="px-4 py-2 bg-green-500 text-white rounded-lg hover:bg-green-600 transition text-sm mr-2">
+                                <i class="fab fa-whatsapp mr-1"></i> WhatsApp
+                            </a>
+                            <a href="https://www.facebook.com/profile.php?id=61568504405153" 
+                               class="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition text-sm">
+                                <i class="fab fa-facebook mr-1"></i> Facebook
+                            </a>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        
+        <!-- Statistics -->
+        <div class="mt-8 grid md:grid-cols-4 gap-6">
+            <div class="bg-green-50 p-6 rounded-lg text-center">
+                <div class="text-2xl font-bold text-green-700">42</div>
+                <div class="text-gray-600">Active Loads</div>
+            </div>
+            <div class="bg-blue-50 p-6 rounded-lg text-center">
+                <div class="text-2xl font-bold text-blue-700">18</div>
+                <div class="text-gray-600">Urgent Loads</div>
+            </div>
+            <div class="bg-yellow-50 p-6 rounded-lg text-center">
+                <div class="text-2xl font-bold text-yellow-700">156</div>
+                <div class="text-gray-600">Loads This Month</div>
+            </div>
+            <div class="bg-purple-50 p-6 rounded-lg text-center">
+                <div class="text-2xl font-bold text-purple-700">$85k+</div>
+                <div class="text-gray-600">Total Load Value</div>
+            </div>
+        </div>
+        
+        <div class="text-center mt-8">
+            <p class="text-gray-600 mb-4">Don't see a load for your route?</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#return-loads-form" class="px-6 py-3 bg-green-600 text-white rounded-lg hover:bg-green-700 transition font-medium">
+                    <i class="fas fa-plus-circle mr-2"></i> Post Your Empty Truck
+                </a>
+                <button id="notifyMe" class="px-6 py-3 border border-green-600 text-green-600 rounded-lg hover:bg-green-50 transition font-medium">
+                    <i class="fas fa-bell mr-2"></i> Notify Me for New Loads
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Equipment -->
+    <section class="max-w-6xl mx-auto px-4 py-12">
+        <h2 class="text-3xl font-bold text-center text-gray-800 mb-2">Featured Equipment</h2>
+        <p class="text-center text-gray-600 mb-8">Popular equipment available for rent</p>
+        
+        <div class="grid md:grid-cols-3 gap-6" id="equipmentContainer">
+            <article class="equipment-card bg-white border rounded-xl overflow-hidden shadow-sm" data-search="tipper truck 10m³ harare">
+                <div class="relative">
+                    <img src="tipper.jpg" alt="Tipper Truck" class="w-full h-44 object-cover">
+                    <span class="absolute top-3 right-3 bg-green-600 text-white text-xs font-medium px-2 py-1 rounded">Available</span>
+                </div>
+                <div class="p-6">
+                    <h3 class="font-semibold text-lg mb-1">10m³ Tipper Truck</h3>
+                    <p class="text-sm text-gray-600 mb-2"><i class="fas fa-map-marker-alt mr-1 text-green-600"></i> Harare</p>
+                    <div class="flex justify-between items-center mb-4">
+                        <span class="text-lg font-bold text-green-700">$250/day</span>
+                        <div class="flex text-yellow-400">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+                    <div class="flex space-x-2">
+                        <a href="https://wa.me/27603633562?text=I%20want%20to%20rent%20the%2010m%C2%B3%20Tipper%20Truck" 
+                           class="flex-1 text-center px-4 py-2 bg-green-500 text-white rounded-lg hover:bg-green-600 transition">
+                            <i class="fab fa-whatsapp mr-2"></i> WhatsApp
+                        </a>
+                        <a href="https://www.facebook.com/profile.php?id=61568504405153" 
+                           class="flex-1 text-center px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition">
+                            <i class="fab fa-facebook mr-2"></i> Facebook
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="equipment-card bg-white border rounded-xl overflow-hidden shadow-sm" data-search="mobile compressor breaking borehole harare">
+                <div class="relative">
+                    <img src="mobilecompressor.jpg" alt="Mobile Compressor" class="w-full h-44 object-cover">
+                    <span class="absolute top-3 right-3 bg-green-600 text-white text-xs font-medium px-2 py-1 rounded">Available</span>
+                </div>
+                <div class="p-6">
+                    <h3 class="font-semibold text-lg mb-1">Mobile Compressor For Breaking & Borehole Cleanouts</h3>
+                    <p class="text-sm text-gray-600 mb-2"><i class="fas fa-map-marker-alt mr-1 text-green-600"></i> Harare</p>
+                    <div class="flex justify-between items-center mb-4">
+                        <span class="text-lg font-bold text-green-700">$80/day</span>
+                        <div class="flex text-yellow-400">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="flex space-x-2">
+                        <a href="https://wa.me/27603633562?text=I%20want%20to%20rent%20the%20Mobile%20Compressor" 
+                           class="flex-1 text-center px-4 py-2 bg-green-500 text-white rounded-lg hover:bg-green-600 transition">
+                            <i class="fab fa-whatsapp mr-2"></i> WhatsApp
+                        </a>
+                        <a href="https://www.facebook.com/profile.php?id=61568504405153" 
+                           class="flex-1 text-center px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition">
+                            <i class="fab fa-facebook mr-2"></i> Facebook
+                        </a>
+                    </div>
+                </div>
+            </article>
+            
+            <article class="equipment-card bg-white border rounded-xl overflow-hidden shadow-sm" data-search="excavator construction harare">
+                <div class="relative">
+                    <img src="tlb.jpg" alt="TLB" class="w-full h-44 object-cover">
+                    <span class="absolute top-3 right-3 bg-green-600 text-white text-xs font-medium px-2 py-1 rounded">Available</span>
+                </div>
+                <div class="p-6">
+                    <h3 class="font-semibold text-lg mb-1">TLB</h3>
+                    <p class="text-sm text-gray-600 mb-2"><i class="fas fa-map-marker-alt mr-1 text-green-600"></i> Harare</p>
+                    <div class="flex justify-between items-center mb-4">
+                        <span class="text-lg font-bold text-green-700">$65/hr (Wet Rate)</span>
+                        <div class="flex text-yellow-400">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="flex space-x-2">
+                        <a href="https://wa.me/27603633562?text=I%20want%20to%20rent%20the%20Excavator" 
+                           class="flex-1 text-center px-4 py-2 bg-green-500 text-white rounded-lg hover:bg-green-600 transition">
+                            <i class="fab fa-whatsapp mr-2"></i> WhatsApp
+                        </a>
+                        <a href="https://www.facebook.com/profile.php?id=61568504405153" 
+                           class="flex-1 text-center px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition">
+                            <i class="fab fa-facebook mr-2"></i> Facebook
+                        </a>
+                    </div>
+                </div>
+            </article>
+        </div>
+        
+        <div class="text-center mt-8">
+            <a href="#" class="px-6 py-3 border border-green-600 text-green-600 rounded-lg hover:bg-green-50 transition font-medium">
+                View All Equipment
+            </a>
+        </div>
+    </section>
+
+    <!-- Premium/Featured Listings -->
+    <section class="max-w-6xl mx-auto px-4 py-12">
+        <div class="flex justify-between items-center mb-8">
+            <div>
+                <h2 class="text-3xl font-bold text-gray-800 mb-2">🌟 Premium Listings</h2>
+                <p class="text-gray-600">Featured equipment from verified owners with priority placement</p>
+            </div>
+            <span class="px-4 py-2 bg-yellow-500 text-white rounded-full text-sm font-medium">Paid Advertisers</span>
+        </div>
+        
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6" id="premiumEquipmentContainer">
+            <!-- Premium listing template -->
+            <article class="premium-equipment-card bg-gradient-to-r from-yellow-50 to-white border-2 border-yellow-200 rounded-xl overflow-hidden shadow-lg relative">
+                <div class="absolute top-3 left-3 z-10">
+                    <span class="px-3 py-1 bg-yellow-500 text-white text-xs font-bold rounded-full">FEATURED</span>
+                </div>
+                <div class="relative">
+                    <img src="premium-truck.jpg" alt="Premium Truck" class="w-full h-48 object-cover">
+                    <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-4">
+                        <span class="text-white font-bold text-lg">🔥 Hot Deal</span>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="font-bold text-xl mb-1">2022 Volvo FH16 750hp</h3>
+                        <div class="flex items-center">
+                            <i class="fas fa-crown text-yellow-500 mr-1"></i>
+                            <span class="text-xs font-medium text-yellow-600">VERIFIED</span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-gray-600 mb-2"><i class="fas fa-map-marker-alt mr-1 text-yellow-500"></i> Harare • Available Now</p>
+                    <div class="flex justify-between items-center mb-4">
+                        <span class="text-xl font-bold text-yellow-700">$450/day</span>
+                        <div class="flex text-yellow-400">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4">Brand new 2022 Volvo FH16 with full GIT insurance, GPS tracking, and 24/7 support.</p>
+                    <div class="flex space-x-2">
+                        <a href="https://wa.me/27603633562?text=I'm interested in the 2022 Volvo FH16 (Premium Listing)" 
+                           class="flex-1 text-center px-4 py-2 bg-yellow-500 text-white rounded-lg hover:bg-yellow-600 transition font-medium">
+                            <i class="fab fa-whatsapp mr-2"></i> WhatsApp
+                        </a>
+                        <a href="https://www.facebook.com/profile.php?id=61568504405153" 
+                           class="flex-1 text-center px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition font-medium">
+                            <i class="fab fa-facebook mr-2"></i> Facebook
+                        </a>
+                    </div>
+                </div>
+            </article>
+            
+            <!-- Premium listing 2 -->
+            <article class="premium-equipment-card bg-gradient-to-r from-yellow-50 to-white border-2 border-yellow-200 rounded-xl overflow-hidden shadow-lg relative">
+                <div class="absolute top-3 left-3 z-10">
+                    <span class="px-3 py-1 bg-yellow-500 text-white text-xs font-bold rounded-full">FEATURED</span>
+                </div>
+                <div class="relative">
+                    <img src="premium-excavator.jpg" alt="Premium Excavator" class="w-full h-48 object-cover">
+                    <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-4">
+                        <span class="text-white font-bold text-lg">⚡ New Arrival</span>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="font-bold text-xl mb-1">CAT 336 Hydraulic Excavator</h3>
+                        <div class="flex items-center">
+                            <i class="fas fa-crown text-yellow-500 mr-1"></i>
+                            <span class="text-xs font-medium text-yellow-600">VERIFIED</span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-gray-600 mb-2"><i class="fas fa-map-marker-alt mr-1 text-yellow-500"></i> Bulawayo • Available Now</p>
+                    <div class="flex justify-between items-center mb-4">
+                        <span class="text-xl font-bold text-yellow-700">$100/hr</span>
+                        <div class="flex text-yellow-400">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4">2023 CAT 336 with 2,500 hours only. Includes operator and full maintenance.</p>
+                    <div class="flex space-x-2">
+                        <a href="https://wa.me/27603633562?text=I'm interested in the CAT 336 Excavator (Premium Listing)" 
+                           class="flex-1 text-center px-4 py-2 bg-yellow-500 text-white rounded-lg hover:bg-yellow-600 transition font-medium">
+                            <i class="fab fa-whatsapp mr-2"></i> WhatsApp
+                        </a>
+                        <a href="https://www.facebook.com/profile.php?id=61568504405153" 
+                           class="flex-1 text-center px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition font-medium">
+                            <i class="fab fa-facebook mr-2"></i> Facebook
+                        </a>
+                    </div>
+                </div>
+            </article>
+            
+            <!-- Premium listing 3 -->
+            <article class="premium-equipment-card bg-gradient-to-r from-yellow-50 to-white border-2 border-yellow-200 rounded-xl overflow-hidden shadow-lg relative">
+                <div class="absolute top-3 left-3 z-10">
+                    <span class="px-3 py-1 bg-yellow-500 text-white text-xs font-bold rounded-full">FEATURED</span>
+                </div>
+                <div class="relative">
+                    <img src="premium-caravan.jpg" alt="Premium Caravan" class="w-full h-48 object-cover">
+                    <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-4">
+                        <span class="text-white font-bold text-lg">🏕️ Luxury</span>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="font-bold text-xl mb-1">2023 Luxury Caravan</h3>
+                        <div class="flex items-center">
+                            <i class="fas fa-crown text-yellow-500 mr-1"></i>
+                            <span class="text-xs font-medium text-yellow-600">VERIFIED</span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-gray-600 mb-2"><i class="fas fa-map-marker-alt mr-1 text-yellow-500"></i> Harare • Available Now</p>
+                    <div class="flex justify-between items-center mb-4">
+                        <span class="text-xl font-bold text-yellow-700">$120/day</span>
+                        <div class="flex text-yellow-400">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4">Fully equipped luxury caravan with AC, kitchen, bathroom. Sleeps 6 people comfortably.</p>
+                    <div class="flex space-x-2">
+                        <a href="https://wa.me/27603633562?text=I'm interested in the Luxury Caravan (Premium Listing)" 
+                           class="flex-1 text-center px-4 py-2 bg-yellow-500 text-white rounded-lg hover:bg-yellow-600 transition font-medium">
+                            <i class="fab fa-whatsapp mr-2"></i> WhatsApp
+                        </a>
+                        <a href="https://www.facebook.com/profile.php?id=61568504405153" 
+                           class="flex-1 text-center px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition font-medium">
+                            <i class="fab fa-facebook mr-2"></i> Facebook
+                        </a>
+                    </div>
+                </div>
+            </article>
+        </div>
+        
+        <div class="text-center mt-8">
+            <a href="#contact" class="px-6 py-3 bg-yellow-500 text-white rounded-lg hover:bg-yellow-600 transition font-medium">
+                <i class="fas fa-star mr-2"></i> Feature Your Equipment
+            </a>
+        </div>
+    </section>
+
+    <!-- New Arrivals -->
+    <section class="max-w-6xl mx-auto px-4 py-12 bg-gray-50 rounded-xl my-8">
+        <div class="flex justify-between items-center mb-8">
+            <div>
+                <h2 class="text-3xl font-bold text-gray-800 mb-2">🆕 New Arrivals</h2>
+                <p class="text-gray-600">Recently listed equipment available for rent</p>
+            </div>
+            <span class="px-4 py-2 bg-green-500 text-white rounded-full text-sm font-medium">Just Added</span>
+        </div>
+        
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6" id="newArrivalsContainer">
+            <!-- New arrival template -->
+            <article class="new-arrival-card bg-white border rounded-xl overflow-hidden shadow-sm hover:shadow-md transition">
+                <div class="relative">
+                    <img src="new-excavator.jpg" alt="New Excavator" class="w-full h-40 object-cover">
+                    <span class="absolute top-3 right-3 bg-green-600 text-white text-xs font-medium px-2 py-1 rounded">NEW</span>
+                </div>
+                <div class="p-4">
+                    <h3 class="font-semibold text-lg mb-1">CAT 320 Excavator</h3>
+                    <p class="text-sm text-gray-600 mb-2"><i class="fas fa-map-marker-alt mr-1 text-green-600"></i> Harare</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-lg font-bold text-green-700">$100/hr</span>
+                        <span class="text-xs text-gray-500">Added: 2 days ago</span>
+                    </div>
+                    <div class="flex space-x-2 mt-3">
+                        <a href="https://wa.me/27603633562?text=I'm interested in the CAT 320 Excavator (New Arrival)" 
+                           class="flex-1 text-center px-3 py-2 bg-green-100 text-green-700 rounded-lg hover:bg-green-200 transition text-sm">
+                            <i class="fab fa-whatsapp mr-1"></i> WhatsApp
+                        </a>
+                        <a href="https://www.facebook.com/profile.php?id=61568504405153" 
+                           class="flex-1 text-center px-3 py-2 bg-blue-100 text-blue-700 rounded-lg hover:bg-blue-200 transition text-sm">
+                            <i class="fab fa-facebook mr-1"></i> Facebook
+                        </a>
+                    </div>
+                </div>
+            </article>
+            
+            <!-- New arrival 2 -->
+            <article class="new-arrival-card bg-white border rounded-xl overflow-hidden shadow-sm hover:shadow-md transition">
+                <div class="relative">
+                    <img src="new-tractor.jpg" alt="New Tractor" class="w-full h-40 object-cover">
+                    <span class="absolute top-3 right-3 bg-green-600 text-white text-xs font-medium px-2 py-1 rounded">NEW</span>
+                </div>
+                <div class="p-4">
+                    <h3 class="font-semibold text-lg mb-1">John Deere 6155R Tractor</h3>
+                    <p class="text-sm text-gray-600 mb-2"><i class="fas fa-map-marker-alt mr-1 text-green-600"></i> Marondera</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-lg font-bold text-green-700">$40/hectare</span>
+                        <span class="text-xs text-gray-500">Added: 1 day ago</span>
+                    </div>
+                    <div class="flex space-x-2 mt-3">
+                        <a href="https://wa.me/27603633562?text=I'm interested in the John Deere Tractor (New Arrival)" 
+                           class="flex-1 text-center px-3 py-2 bg-green-100 text-green-700 rounded-lg hover:bg-green-200 transition text-sm">
+                            <i class="fab fa-whatsapp mr-1"></i> WhatsApp
+                        </a>
+                        <a href="https://www.facebook.com/profile.php?id=61568504405153" 
+                           class="flex-1 text-center px-3 py-2 bg-blue-100 text-blue-700 rounded-lg hover:bg-blue-200 transition text-sm">
+                            <i class="fab fa-facebook mr-1"></i> Facebook
+                        </a>
+                    </div>
+                </div>
+            </article>
+            
+            <!-- New arrival 3 -->
+            <article class="new-arrival-card bg-white border rounded-xl overflow-hidden shadow-sm hover:shadow-md transition">
+                <div class="relative">
+                    <img src="new-generator.jpg" alt="New Generator" class="w-full h-40 object-cover">
+                    <span class="absolute top-3 right-3 bg-green-600 text-white text-xs font-medium px-2 py-1 rounded">NEW</span>
+                </div>
+                <div class="p-4">
+                    <h3 class="font-semibold text-lg mb-1">75kVA Silent Generator</h3>
+                    <p class="text-sm text-gray-600 mb-2"><i class="fas fa-map-marker-alt mr-1 text-green-600"></i> Chitungwiza</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-lg font-bold text-green-700">$85/day</span>
+                        <span class="text-xs text-gray-500">Added: 3 days ago</span>
+                    </div>
+                    <div class="flex space-x-2 mt-3">
+                        <a href="https://wa.me/27603633562?text=I'm interested in the 75kVA Generator (New Arrival)" 
+                           class="flex-1 text-center px-3 py-2 bg-green-100 text-green-700 rounded-lg hover:bg-green-200 transition text-sm">
+                            <i class="fab fa-whatsapp mr-1"></i> WhatsApp
+                        </a>
+                        <a href="https://www.facebook.com/profile.php?id=61568504405153" 
+                           class="flex-1 text-center px-3 py-2 bg-blue-100 text-blue-700 rounded-lg hover:bg-blue-200 transition text-sm">
+                            <i class="fab fa-facebook mr-1"></i> Facebook
+                        </a>
+                    </div>
+                </div>
+            </article>
+            
+            <!-- New arrival 4 -->
+            <article class="new-arrival-card bg-white border rounded-xl overflow-hidden shadow-sm hover:shadow-md transition">
+                <div class="relative">
+                    <img src="new-trailer.jpg" alt="New Trailer" class="w-full h-40 object-cover">
+                    <span class="absolute top-3 right-3 bg-green-600 text-white text-xs font-medium px-2 py-1 rounded">NEW</span>
+                </div>
+                <div class="p-4">
+                    <h3 class="font-semibold text-lg mb-1">40ft Flatbed Trailer</h3>
+                    <p class="text-sm text-gray-600 mb-2"><i class="fas fa-map-marker-alt mr-1 text-green-600"></i> Harare</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-lg font-bold text-green-700">$80/day</span>
+                        <span class="text-xs text-gray-500">Added: Today</span>
+                    </div>
+                    <div class="flex space-x-2 mt-3">
+                        <a href="https://wa.me/27603633562?text=I'm interested in the 40ft Flatbed Trailer (New Arrival)" 
+                           class="flex-1 text-center px-3 py-2 bg-green-100 text-green-700 rounded-lg hover:bg-green-200 transition text-sm">
+                            <i class="fab fa-whatsapp mr-1"></i> WhatsApp
+                        </a>
+                        <a href="https://www.facebook.com/profile.php?id=61568504405153" 
+                           class="flex-1 text-center px-3 py-2 bg-blue-100 text-blue-700 rounded-lg hover:bg-blue-200 transition text-sm">
+                            <i class="fab fa-facebook mr-1"></i> Facebook
+                        </a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Equipment Owner Registration -->
+    <section id="owner-registration" class="max-w-4xl mx-auto px-4 py-12">
+        <h2 class="text-3xl font-bold text-center text-gray-800 mb-2">Register as Equipment Owner</h2>
+        <p class="text-center text-gray-600 mb-8">Complete your profile to become a verified equipment owner on Rent It Africa</p>
+        
+        <form id="ownerRegistrationForm" class="bg-white border rounded-xl p-8 space-y-6 shadow-sm">
+            <!-- Owner/Business Information -->
+            <div class="bg-green-50 p-6 rounded-lg">
+                <h3 class="text-xl font-bold text-gray-800 mb-4">📋 Owner/Business Information</h3>
+                
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block mb-2 font-medium text-gray-700">Full Name *</label>
+                        <input type="text" id="ownerFullName" required class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500" placeholder="Name(s) and Surname">
+                    </div>
+                    <div>
+                        <label class="block mb-2 font-medium text-gray-700">ID / Passport No *</label>
+                        <input type="text" id="ownerPassport" required class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500" placeholder="Valid ID or Passport Number">
+                    </div>
+                    <div>
+                        <label class="block mb-2 font-medium text-gray-700">Company Name</label>
+                        <input type="text" id="ownerCompanyName" class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500" placeholder="Company name">
+                    </div>
+                    <div>
+                        <label class="block mb-2 font-medium text-gray-700">WhatsApp *</label>
+                        <input type="text" id="ownerWhatsApp" required class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500" placeholder="Required">
+                    </div>
+                    <div>
+                        <label class="block mb-2 font-medium text-gray-700">Other Phone</label>
+                        <input type="text" id="ownerOtherPhone" class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500" placeholder="Company Landline If Available">
+                    </div>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block mb-2 font-medium text-gray-700">Email Address</label>
+                        <input type="email" id="ownerEmail" class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500">
+                    </div>
+                    <div>
+                        <label class="block mb-2 font-medium text-gray-700">Business Type</label>
+                        <select id="businessType" class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500">
+                            <option value="Individual Owner">Individual Owner</option>
+                            <option value="Small Business">Small Business</option>
+                            <option value="Transport Company">Transport Company</option>
+                            <option value="Construction Company">Construction Company</option>
+                            <option value="Mining Company">Mining Company</option>
+                            <option value="Agriculture Business">Farm or Agriculture Business</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div>
+                    <label class="block mb-2 font-medium text-gray-700">Physical Address *</label>
+                    <input type="text" id="ownerAddress" required class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500" placeholder="Street address, suburb, city">
+                </div>
+            </div>
+
+            <!-- Equipment Details -->
+            <div class="bg-blue-50 p-6 rounded-lg">
+                <h3 class="text-xl font-bold text-gray-800 mb-4">🚚 Equipment Details</h3>
+                
+                <div id="equipmentList">
+                    <!-- First equipment entry -->
+                    <div class="equipment-entry border-b pb-6 mb-6">
+                        <h4 class="font-semibold text-lg mb-4">Equipment #1</h4>
+                        
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block mb-2 font-medium text-gray-700">Equipment Type *</label>
+                                <select name="equipmentType" required class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500">
+                                    <option value="">Select type</option>
+                                    <option value="Truck">Truck</option>
+                                    <option value="Trailer">Trailer</option>
+                                    <option value="Yellow Machine / Construction">Yellow Machine / Construction</option>
+                                    <option value="Agric Machine">Agric Machine</option>
+                                    <option value="Recreational">Recreational / Caravan / Luggage Trailer / Boat</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block mb-2 font-medium text-gray-700">Description *</label>
+                                <input type="text" name="equipmentDescription" required class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500" placeholder="e.g., Rigid (5t), Tractor (450hp), TLB, Generator (10KVa), Plough (4 disc)">
+                            </div>
+
+                            <div>
+                                <label class="block mb-2 font-medium text-gray-700">Make & Model *</label>
+                                <input type="text" name="equipmentModel" required class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500" placeholder="e.g., M-Benz Actros 3344, Claas,">
+                            </div>
+                        </div>
+                        
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block mb-2 font-medium text-gray-700">Registration Number *</label>
+                                <input type="text" name="regNumber" required class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500" placeholder="e.g., ABC1234">
+                            </div>
+                            <div>
+                                <label class="block mb-2 font-medium text-gray-700">Serial/Chassis Number</label>
+                                <input type="text" name="serialNumber" class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500">
+                            </div>
+                        </div>
+                        
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block mb-2 font-medium text-gray-700">Fleet Number (if applicable)</label>
+                                <input type="text" name="fleetNumber" class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500" placeholder="eg Truck No H0010, Trailer No T023">
+                            </div>
+                            <div>
+                                <label class="block mb-2 font-medium text-gray-700">Year of Manufacture</label>
+                                <input type="number" name="manufactureYear" class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500" min="1990" max="2025">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <button type="button" id="addEquipment" class="w-full px-4 py-3 bg-blue-100 text-blue-700 rounded-lg hover:bg-blue-200 transition font-medium">
+                    <i class="fas fa-plus-circle mr-2"></i> Add Another Equipment
+                </button>
+            </div>
+
+            <!-- Documents & Insurance -->
+            <div class="bg-yellow-50 p-6 rounded-lg">
+                <h3 class="text-xl font-bold text-gray-800 mb-4">📄 Documents & Insurance</h3>
+                
+                <div class="space-y-6">
+                    <div>
+                        <label class="block mb-2 font-medium text-gray-700">Licence Disc Valid Until</label>
+                        <input type="date" id="licenceExpiry" class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500">
+                    </div>
+                    
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block mb-2 font-medium text-gray-700">Insurance Type</label>
+                            <select id="insuranceType" class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500">
+                                <option value="Third Party">Third Party Only</option>
+                                <option value="Comprehensive">Comprehensive</option>
+                                <option value="GIT Included">GIT (Goods In Transit) Included</option>
+                                <option value="No Insurance">No Insurance</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block mb-2 font-medium text-gray-700">Insurance Expiry Date</label>
+                            <input type="date" id="insuranceExpiry" class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500">
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <label class="block mb-2 font-medium text-gray-700">GIT (Goods In Transit) Insurance</label>
+                        <select id="gitInsurance" class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500">
+                            <option value="No GIT">No GIT Insurance</option>
+                            <option value="GIT Included">GIT Insurance Included</option>
+                            <option value="GIT Optional">GIT Available (Optional)</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Photo Uploads -->
+            <div class="bg-purple-50 p-6 rounded-lg">
+                <h3 class="text-xl font-bold text-gray-800 mb-4">📸 Equipment Photos & Documents</h3>
+                
+                <div class="space-y-4">
+                    <div>
+                        <label class="block mb-2 font-medium text-gray-700">Upload Equipment Photos *</label>
+                        <div class="border-2 border-dashed border-gray-300 rounded-lg p-6 text-center">
+                            <i class="fas fa-camera text-gray-400 text-3xl mb-2"></i>
+                            <p class="text-gray-500">Upload clear photos of your equipment</p>
+                            <input type="file" id="equipmentPhotosInput" multiple class="hidden">
+                            <button type="button" id="selectEquipmentPhotos" class="mt-2 px-4 py-2 bg-gray-100 text-gray-700 rounded-lg hover:bg-gray-200 transition">Select Photos</button>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <label class="block mb-2 font-medium text-gray-700">Upload Registration Documents</label>
+                        <div class="border-2 border-dashed border-gray-300 rounded-lg p-6 text-center">
+                            <i class="fas fa-file-alt text-gray-400 text-3xl mb-2"></i>
+                            <p class="text-gray-500">Upload registration papers, licence discs, etc.</p>
+                            <input type="file" id="registrationDocsInput" multiple class="hidden">
+                            <button type="button" id="selectRegistrationDocs" class="mt-2 px-4 py-2 bg-gray-100 text-gray-700 rounded-lg hover:bg-gray-200 transition">Select Documents</button>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <label class="block mb-2 font-medium text-gray-700">Upload Insurance Documents</label>
+                        <div class="border-2 border-dashed border-gray-300 rounded-lg p-6 text-center">
+                            <i class="fas fa-shield-alt text-gray-400 text-3xl mb-2"></i>
+                            <p class="text-gray-500">Upload insurance certificates, GIT documents</p>
+                            <input type="file" id="insuranceDocsInput" multiple class="hidden">
+                            <button type="button" id="selectInsuranceDocs" class="mt-2 px-4 py-2 bg-gray-100 text-gray-700 rounded-lg hover:bg-gray-200 transition">Select Documents</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Terms and Submit -->
+            <div class="bg-gray-50 p-6 rounded-lg">
+                <div class="flex items-start">
+                    <input type="checkbox" id="termsAgree" required class="mt-1 mr-3">
+                    <label for="termsAgree" class="text-gray-700">
+                        I confirm that all information provided is accurate and I agree to Rent It Africa's 
+                        <a href="#" class="text-green-600 hover:text-green-700">Terms of Service</a> and 
+                        <a href="#" class="text-green-600 hover:text-green-700">Privacy Policy</a>
+                    </label>
+                </div>
+            </div>
+
+            <button type="submit" class="w-full px-4 py-3 bg-green-600 text-white rounded-lg hover:bg-green-700 transition font-medium">
+                <i class="fas fa-user-check mr-2"></i> Complete Registration
+            </button>
+            
+            <p class="text-center text-sm text-gray-500">
+                Already registered? <a href="#contact" class="text-green-600 hover:text-green-700">Contact us to update your details</a>
+            </p>
+        </form>
+    </section>
+
+    <!-- Technicians & Workshop Services Registration -->
+    <section id="technician-registration" class="max-w-4xl mx-auto px-4 py-12">
+        <h2 class="text-3xl font-bold text-center text-gray-800 mb-2">Register as Technician/Workshop Service</h2>
+        <p class="text-center text-gray-600 mb-8">Join our network of verified technicians and workshop services for equipment maintenance and repairs</p>
+        
+        <form id="technicianRegistrationForm" class="bg-white border rounded-xl p-8 space-y-6 shadow-sm">
+            <!-- Technician/Workshop Information -->
+            <div class="bg-orange-50 p-6 rounded-lg">
+                <h3 class="text-xl font-bold text-gray-800 mb-4">👨‍🔧 Technician/Workshop Information</h3>
+                
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block mb-2 font-medium text-gray-700">Full Name *</label>
+                        <input type="text" id="techFullName" required class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500" placeholder="Your Full Name(s) & Surname">
+                    </div>
+                    <div>
+                        <label class="block mb-2 font-medium text-gray-700">ID/Passport *</label>
+                        <input type="text" id="techPassport" required class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500" placeholder="ID or Passport Number">
+                    </div>
+                    <div>
+                        <label class="block mb-2 font-medium text-gray-700">Company Name</label>
+                        <input type="text" id="techCompanyName" class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500" placeholder="Company or Workshop Name">
+                    </div>
+                    <div>
+                        <label class="block mb-2 font-medium text-gray-700">Phone / WhatsApp *</label>
+                        <input type="text" id="techContact" required class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500" placeholder="Phone number">
+                    </div>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block mb-2 font-medium text-gray-700">Email Address</label>
+                        <input type="email" id="techEmail" class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500">
+                    </div>
+                    <div>
+                        <label class="block mb-2 font-medium text-gray-700">Service Type</label>
+                        <select id="serviceType" class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500">
+                            <option value="Individual Technician">Individual Technician</option>
+                            <option value="Workshop Service">Workshop Service</option>
+                            <option value="Mobile Service">Mobile Service</option>
+                            <option value="Specialized Service Center">Specialized Service Center</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div>
+                    <label class="block mb-2 font-medium text-gray-700">Physical Address/Service Area *</label>
+                    <input type="text" id="techAddress" required class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500" placeholder="Workshop address or areas you serve">
+                </div>
+            </div>
+
+            <!-- Specializations & Skills -->
+            <div class="bg-purple-50 p-6 rounded-lg">
+                <h3 class="text-xl font-bold text-gray-800 mb-4">🛠️ Specializations & Skills</h3>
+                
+                <div class="mb-6">
+                    <label class="block mb-2 font-medium text-gray-700">Primary Specialization *</label>
+                    <select id="primarySpecialization" required class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500">
+                        <option value="">Select your main specialization</option>
+                        <option value="Diesel Plant Fitter">Diesel Plant Fitter</option>
+                        <option value="Heavy Equipment Mechanic">Heavy Equipment Mechanic</option>
+                        <option value="Auto Electric Technician">Auto Electric Technician</option>
+                        <option value="Hydraulic Technician">Hydraulic Technician</option>
+                        <option value="Pneumatic Technician">Pneumatic Technician</option>
+                        <option value="Engine Specialist">Engine Specialist</option>
+                        <option value="Transmission Specialist">Transmission Specialist</option>
+                        <option value="Fabrication & Welding">Fabrication & Welding</option>
+                        <option value="General Mechanical Repairs">General Mechanical Repairs</option>
+                        <option value="Other Services">Other Services</option>
+                    </select>
+                </div>
+                
+                <div class="mb-6">
+                    <label class="block mb-2 font-medium text-gray-700">Additional Skills & Services</label>
+                    <div class="grid md:grid-cols-2 gap-4">
+                        <label class="flex items-center">
+                            <input type="checkbox" name="skills" value="Engine Overhauls" class="mr-2">
+                            <span>Engine Overhauls</span>
+                        </label>
+                        <label class="flex items-center">
+                            <input type="checkbox" name="skills" value="Electrical Diagnostics" class="mr-2">
+                            <span>Electrical Diagnostics</span>
+                        </label>
+                        <label class="flex items-center">
+                            <input type="checkbox" name="skills" value="Hydraulic Repairs" class="mr-2">
+                            <span>Hydraulic Repairs</span>
+                        </label>
+                        <label class="flex items-center">
+                            <input type="checkbox" name="skills" value="Pneumatic Systems" class="mr-2">
+                            <span>Pneumatic Systems</span>
+                        </label>
+                        <label class="flex items-center">
+                            <input type="checkbox" name="skills" value="Brake Systems" class="mr-2">
+                            <span>Brake Systems</span>
+                        </label>
+                        <label class="flex items-center">
+                            <input type="checkbox" name="skills" value="Suspension Repairs" class="mr-2">
+                            <span>Suspension Repairs</span>
+                        </label>
+                        <label class="flex items-center">
+                            <input type="checkbox" name="skills" value="Diagnostics & Testing" class="mr-2">
+                            <span>Diagnostics & Testing</span>
+                        </label>
+                        <label class="flex items-center">
+                            <input type="checkbox" name="skills" value="Preventive Maintenance" class="mr-2">
+                            <span>Preventive Maintenance</span>
+                        </label>
+                        <label class="flex items-center">
+                            <input type="checkbox" name="skills" value="Emergency Repairs" class="mr-2">
+                            <span>Emergency Repairs</span>
+                        </label>
+                        <label class="flex items-center">
+                            <input type="checkbox" name="skills" value="On-site Services" class="mr-2">
+                            <span>On-site Services</span>
+                        </label>
+                        <label class="flex items-center">
+                            <input type="checkbox" name="skills" value="Recreational Equipment Services" class="mr-2">
+                            <span>Recreational Equipment Services/Boats/Caravans/Bikes</span>
+                        </label>
+                        <label class="flex items-center">
+                            <input type="checkbox" name="skills" value="Other Services" class="mr-2">
+                            <span>Other Services</span>
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block mb-2 font-medium text-gray-700">Equipment Types You Service</label>
+                        <select id="equipmentTypes" multiple class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500">
+                            <option value="Trucks">Trucks</option>
+                            <option value="Trailers">Trailers</option>
+                            <option value="Mining Equipment">Mining Equipment</option>
+                            <option value="Construction Equipment">Construction Equipment</option>
+                            <option value="Agricultural Equipment">Agricultural Equipment</option>
+                            <option value="Recreational Equipment">Recreational Equipment</option>	
+                        </select>
+                        <p class="text-sm text-gray-500 mt-1">Hold Ctrl to select multiple</p>
+                    </div>
+                    <div>
+                        <label class="block mb-2 font-medium text-gray-700">Brands You Specialize In</label>
+                        <input type="text" id="specializedBrands" class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500" placeholder="e.g., Toyota, Caterpillar, Komatsu, John Deere">
+                    </div>
+                </div>
+                
+                <div>
+                    <label class="block mb-2 font-medium text-gray-700">If Other Services Selected</label>
+                    <textarea id="AreaOfSpecialization" rows="3" class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500" placeholder="List/describe your services, e.g. repair of tarpaulins/tents, tyres, panel beating, etc, & companies you've worked with."></textarea>
+                </div>
+            </div>
+
+            <!-- Experience & Qualifications -->
+            <div class="bg-blue-50 p-6 rounded-lg">
+                <h3 class="text-xl font-bold text-gray-800 mb-4">📚 Experience & Qualifications</h3>
+                
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block mb-2 font-medium text-gray-700">Years of Experience *</label>
+                        <select id="yearsExperience" required class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500">
+                            <option value="1-2 years">1-2 years</option>
+                            <option value="3-5 years">3-5 years</option>
+                            <option value="5-10 years">5-10 years</option>
+                            <option value="10+ years">10+ years</option>
+                            <option value="15+ years">15+ years</option>
+                            <option value="20+ years">20+ years</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block mb-2 font-medium text-gray-700">Certifications</label>
+                        <input type="text" id="certifications" class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500" placeholder="e.g., Trade Test, Manufacturer Certifications">
+                    </div>
+                </div>
+                
+                <div>
+                    <label class="block mb-2 font-medium text-gray-700">Previous Experience/Companies</label>
+                    <textarea id="previousExperience" rows="3" class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500" placeholder="Briefly describe your work history or notable companies you've worked with"></textarea>
+                </div>
+            </div>
+
+            <!-- Service Details -->
+            <div class="bg-green-50 p-6 rounded-lg">
+                <h3 class="text-xl font-bold text-gray-800 mb-4">💼 Service Details</h3>
+                
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block mb-2 font-medium text-gray-700">Service Rate</label>
+                        <select id="serviceRate" class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500">
+                            <option value="Hourly Rate">Hourly Rate</option>
+                            <option value="Daily Rate">Daily Rate</option>
+                            <option value="Project Based">Project Based</option>
+                            <option value="Call-out Fee + Hourly">Call-out Fee + Hourly</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block mb-2 font-medium text-gray-700">Rate (USD)</label>
+                        <input type="number" id="rateAmount" class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500" placeholder="e.g., 25">
+                    </div>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block mb-2 font-medium text-gray-700">Availability</label>
+                        <select id="techAvailability" class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500">
+                            <option value="24/7 Emergency">24/7 Emergency Services</option>
+                            <option value="Business Hours">Business Hours Only</option>
+                            <option value="Weekdays">Weekdays Only</option>
+                            <option value="Flexible">Flexible Hours</option>
+                            <option value="On Call">On Call Basis</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block mb-2 font-medium text-gray-700">Response Time</label>
+                        <select id="responseTime" class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500">
+                            <option value="Immediate">Immediate (Same Day)</option>
+                            <option value="24 hours">Within 24 Hours</option>
+                            <option value="48 hours">Within 48 Hours</option>
+                            <option value="Scheduled">By Appointment</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div>
+                    <label class="block mb-2 font-medium text-gray-700">Service Description</label>
+                    <textarea id="serviceDescription" rows="3" class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500" placeholder="Describe your services, specialties, and what makes you unique"></textarea>
+                </div>
+            </div>
+
+            <!-- Tools & Equipment -->
+            <div class="bg-yellow-50 p-6 rounded-lg">
+                <h3 class="text-xl font-bold text-gray-800 mb-4">🔧 Tools & Equipment</h3>
+                
+                <div class="space-y-4">
+                    <div>
+                        <label class="block mb-2 font-medium text-gray-700">Diagnostic Equipment Available</label>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <label class="flex items-center">
+                                <input type="checkbox" name="tools" value="Computer Diagnostics" class="mr-2">
+                                <span>Computer Diagnostics</span>
+                            </label>
+                            <label class="flex items-center">
+                                <input type="checkbox" name="tools" value="Hydraulic Test Equipment" class="mr-2">
+                                <span>Hydraulic Test Equipment</span>
+                            </label>
+                            <label class="flex items-center">
+                                <input type="checkbox" name="tools" value="Electrical Test Equipment" class="mr-2">
+                                <span>Electrical Test Equipment</span>
+                            </label>
+                            <label class="flex items-center">
+                                <input type="checkbox" name="tools" value="Pressure Testing" class="mr-2">
+                                <span>Pressure Testing</span>
+                            </label>
+                            <label class="flex items-center">
+                                <input type="checkbox" name="tools" value="Welding Equipment" class="mr-2">
+                                <span>Welding Equipment</span>
+                            </label>
+                            <label class="flex items-center">
+                                <input type="checkbox" name="tools" value="Machine Tools" class="mr-2">
+                                <span>Machine Tools</span>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <label class="block mb-2 font-medium text-gray-700">Service Vehicle</label>
+                        <select id="serviceVehicle" class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500">
+                            <option value="No service vehicle">No service vehicle</option>
+                            <option value="Mobile service van">Mobile service van</option>
+                            <option value="Service truck">Service truck</option>
+                            <option value="Tool trailer">Tool trailer</option>
+                            <option value="Multiple vehicles">Multiple service vehicles</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Documents & Portfolio -->
+            <div class="bg-red-50 p-6 rounded-lg">
+                <h3 class="text-xl font-bold text-gray-800 mb-4">📄 Documents & Portfolio</h3>
+                
+                <div class="space-y-4">
+                    <div>
+                        <label class="block mb-2 font-medium text-gray-700">Upload Certifications & Licenses</label>
+                        <div class="border-2 border-dashed border-gray-300 rounded-lg p-6 text-center">
+                            <i class="fas fa-file-certificate text-gray-400 text-3xl mb-2"></i>
+                            <p class="text-gray-500">Upload trade certificates, licenses, qualifications</p>
+                            <input type="file" id="certificationDocsInput" multiple class="hidden">
+                            <button type="button" id="selectCertificationDocs" class="mt-2 px-4 py-2 bg-gray-100 text-gray-700 rounded-lg hover:bg-gray-200 transition">Select Documents</button>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <label class="block mb-2 font-medium text-gray-700">Upload Portfolio/Work Photos</label>
+                        <div class="border-2 border-dashed border-gray-300 rounded-lg p-6 text-center">
+                            <i class="fas fa-camera text-gray-400 text-3xl mb-2"></i>
+                            <p class="text-gray-500">Upload photos of your work, workshop, or equipment</p>
+                            <input type="file" id="portfolioPhotosInput" multiple class="hidden">
+                            <button type="button" id="selectPortfolioPhotos" class="mt-2 px-4 py-2 bg-gray-100 text-gray-700 rounded-lg hover:bg-gray-200 transition">Select Photos</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Terms and Submit -->
+            <div class="bg-gray-50 p-6 rounded-lg">
+                <div class="flex items-start">
+                    <input type="checkbox" id="techTermsAgree" required class="mt-1 mr-3">
+                    <label for="techTermsAgree" class="text-gray-700">
+                        I confirm that all information provided is accurate and I agree to Rent It Africa's 
+                        <a href="#" class="text-green-600 hover:text-green-700">Technician Terms of Service</a> and 
+                        <a href="#" class="text-green-600 hover:text-green-700">Privacy Policy</a>
+                    </label>
+                </div>
+            </div>
+
+            <button type="submit" class="w-full px-4 py-3 bg-green-600 text-white rounded-lg hover:bg-green-700 transition font-medium">
+                <i class="fas fa-tools mr-2"></i> Complete Technician Registration
+            </button>
+            
+            <p class="text-center text-sm text-gray-500">
+                Already registered? <a href="#contact" class="text-green-600 hover:text-green-700">Contact us to update your details</a>
+            </p>
+        </form>
+    </section>
+
+    <!-- List Your Equipment Form -->
+<section id="list-equipment-form" class="max-w-3xl mx-auto px-4 py-12">
+  <h2 class="text-3xl font-bold text-center text-gray-800 mb-2">List Your Equipment</h2>
+  <p class="text-center text-gray-600 mb-8">Earn money by renting out your underutilized equipment</p>
+  
+  <form id="equipmentForm" class="bg-white border rounded-xl p-8 space-y-6 shadow-sm">
+    <!-- 👇 Your original form fields remain unchanged -->
+    <!-- (Name, Company, Phone, Passport, Category, Title, Location, Rate, etc.) -->
+    <!-- ... -->
+    <button type="submit" class="w-full px-4 py-3 bg-green-600 text-white rounded-lg hover:bg-green-700 transition font-medium">
+      <i class="fas fa-paper-plane mr-2"></i> Submit Equipment Listing
+    </button>
+  </form>
+</section>
+
+<!-- 👇 New Equipment Display Section -->
+<section id="equipment-listings" class="max-w-4xl mx-auto px-4 py-12">
+  <h2 class="text-2xl font-bold text-gray-800 mb-4">🚚 Equipment Listings</h2>
+  <!-- Backend will inject equipment cards here -->
+  <div id="equipmentContainer" class="grid md:grid-cols-3 gap-6"></div>
+</section>
+
+    <!-- Loads Form -->
+<section id="return-loads-form" class="max-w-3xl mx-auto px-4 py-12">
+  <h2 class="text-3xl font-bold text-center text-gray-800 mb-2">🔄 Post a Load</h2>
+  <p class="text-center text-gray-600 mb-8">Connect truckers with empty loads to shippers with cargo</p>
+  
+  <form id="returnForm" class="bg-white border rounded-xl p-8 space-y-6 shadow-sm">
+    <div class="grid md:grid-cols-2 gap-6">
+      <div>
+        <label class="block mb-2 font-medium text-gray-700">Your Name *</label>
+        <input type="text" id="loadName" required class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500" placeholder="Your name(s) & surname">
+      </div>
+      <div>
+        <label class="block mb-2 font-medium text-gray-700">Company Name</label>
+        <input type="text" id="loadCompanyName" class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500" placeholder="Company name">
+      </div>
+      <div>
+        <label class="block mb-2 font-medium text-gray-700">Phone / WhatsApp *</label>
+        <input type="text" id="loadPhone" required class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500" placeholder="Phone number">
+      </div>
+    </div>
+    
+    <div>
+      <label class="block mb-2 font-medium text-gray-700">Are you a:</label>
+      <select id="loadRole" required class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500">
+        <option value="">Select your role</option>
+        <option value="Truck Owner">Truck Owner (empty truck)</option>
+        <option value="Shipper">Shipper (load needing transport)</option>
+      </select>
+    </div>
+    
+    <div class="grid md:grid-cols-2 gap-6">
+      <div>
+        <label class="block mb-2 font-medium text-gray-700">Origin *</label>
+        <input type="text" id="loadOrigin" required class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500" placeholder="Loading Site/Address">
+      </div>
+      <div>
+        <label class="block mb-2 font-medium text-gray-700">Destination *</label>
+        <input type="text" id="loadDestination" required class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500" placeholder="Offloading Site/Address">
+      </div>
+    </div>
+    
+    <div>
+      <label class="block mb-2 font-medium text-gray-700">Date</label>
+      <input type="date" id="loadDate" required class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500">
+    </div>
+    
+    <div>
+      <label class="block mb-2 font-medium text-gray-700">Load Details</label>
+      <textarea id="loadDetails" rows="4" class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500" placeholder="Describe the load, weight, dimensions, special requirements..."></textarea>
+    </div>
+    
+    <button type="submit" class="w-full px-4 py-3 bg-green-600 text-white rounded-lg hover:bg-green-700 transition font-medium">
+      <i class="fab fa-whatsapp mr-2"></i> Send via WhatsApp
+    </button>
+  </form>
+</section>
+
+<!-- 👇 New Loads Display Section -->
+<section id="available-loads" class="max-w-4xl mx-auto px-4 py-12">
+  <h2 class="text-2xl font-bold text-gray-800 mb-4">📦 Available Loads</h2>
+  <table class="w-full bg-white shadow rounded">
+    <thead>
+      <tr class="bg-gray-200">
+        <th class="p-2">Origin</th>
+        <th class="p-2">Destination</th>
+        <th class="p-2">Truck Required</th>
+        <th class="p-2">Rate (USD)</th>
+      </tr>
+    </thead>
+    <!-- 👇 Backend will inject rows here -->
+    <tbody id="loadsContainer"></tbody>
+  </table>
+</section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="max-w-6xl mx-auto px-4 py-12 bg-white rounded-xl shadow-sm my-8">
+        <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">What Our Customers Say</h2>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-gray-50 p-6 rounded-lg">
+                <div class="flex text-yellow-400 mb-4">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="text-gray-600 mb-4">"Found a tipper truck for my construction project within hours. The owner was professional and the process was smooth."</p>
+                <div class="flex items-center">
+                    <div class="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center mr-3">
+                        <span class="text-green-600 font-bold">TM</span>
+                    </div>
+                    <div>
+                        <p class="font-medium">Tinashe M.</p>
+                        <p class="text-sm text-gray-500">Construction Manager</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-gray-50 p-6 rounded-lg">
+                <div class="flex text-yellow-400 mb-4">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <p class="text-gray-600 mb-4">"As a truck owner, Rent It Africa helped me find return loads for my empty trips. Increased my revenue significantly."</p>
+                <div class="flex items-center">
+                    <div class="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center mr-3">
+                        <span class="text-green-600 font-bold">CH</span>
+                    </div>
+                    <div>
+                        <p class="font-medium">C. Hwenjere - Cledga Logistics</p>
+                        <p class="text-sm text-gray-500">Logistics Manager</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-gray-50 p-6 rounded-lg">
+                <div class="flex text-yellow-400 mb-4">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="text-gray-600 mb-4">"Rented a caravan for our family trip to Victoria Falls. The process was easy and the owner was very helpful."</p>
+                <div class="flex items-center">
+                    <div class="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center mr-3">
+                        <span class="text-green-600 font-bold">SK</span>
+                    </div>
+                    <div>
+                        <p class="font-medium">Sarah K.</p>
+                        <p class="text-sm text-gray-500">Tourist</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="text-center mt-8">
+            <p class="text-gray-600 mb-4">Share your experience with us on social media</p>
+            <div class="flex justify-center space-x-4">
+                <a href="https://wa.me/27603633562?text=I%20want%20to%20share%20my%20Rent%20It%20Africa%20experience" 
+                   class="px-4 py-2 bg-green-500 text-white rounded-lg hover:bg-green-600 transition">
+                    <i class="fab fa-whatsapp mr-2"></i> Share on WhatsApp
+                </a>
+                <a href="https://www.facebook.com/profile.php?id=61568504405153" 
+                   class="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition">
+                    <i class="fab fa-facebook mr-2"></i> Share on Facebook
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="max-w-6xl mx-auto px-4 py-12">
+        <div class="bg-white border rounded-xl p-8 shadow-sm">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-8">About Rent It Africa</h2>
+            
+            <div class="grid md:grid-cols-2 gap-8 items-center">
+                <div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Connecting Equipment Owners with Renters Across Africa</h3>
+                    <p class="text-gray-600 mb-4">
+                        Rent It Africa is a pioneering platform that bridges the gap between equipment owners and those who need to rent machinery, vehicles, and specialized equipment. Founded with the vision of creating a transparent, efficient marketplace, we serve the construction, mining, agriculture, transport, and recreational sectors across Zimbabwe and beyond.
+                    </p>
+                    <p class="text-gray-600 mb-4">
+                        We understand that idle equipment represents lost revenue for owners, while project delays due to equipment shortages cost businesses time and money. Our platform solves both problems by making it easy to list, discover, and rent equipment through a trusted, verified network.
+                    </p>
+                    <div class="flex items-center space-x-4 mb-6">
+                        <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center">
+                            <i class="fas fa-shield-alt text-green-600 text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-800">Verified Owners & Equipment</h4>
+                            <p class="text-sm text-gray-600">All listed equipment undergoes verification for safety and legitimacy</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <img src="about-image.jpg" alt="About Rent It Africa" class="w-full h-64 object-cover rounded-lg shadow-lg">
+                    <div class="absolute -bottom-4 -right-4 bg-green-600 text-white p-6 rounded-lg shadow-lg max-w-xs">
+                        <h4 class="font-bold text-lg mb-2">Our Mission</h4>
+                        <p class="text-sm">To unlock Africa's economic potential by maximizing equipment utilization through trusted digital connections.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-12 grid md:grid-cols-3 gap-8">
+                <div class="text-center p-6 bg-green-50 rounded-lg">
+                    <div class="w-16 h-16 bg-green-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-bullseye text-white text-2xl"></i>
+                    </div>
+                    <h4 class="font-bold text-lg mb-2">Our Vision</h4>
+                    <p class="text-gray-600">To become Africa's most trusted equipment rental and logistics marketplace, connecting resources across borders.</p>
+                </div>
+                
+                <div class="text-center p-6 bg-blue-50 rounded-lg">
+                    <div class="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-handshake text-white text-2xl"></i>
+                    </div>
+                    <h4 class="font-bold text-lg mb-2">Our Values</h4>
+                    <p class="text-gray-600">Trust, transparency, efficiency, and community. We believe in creating win-win situations for all parties.</p>
+                </div>
+                
+                <div class="text-center p-6 bg-yellow-50 rounded-lg">
+                    <div class="w-16 h-16 bg-yellow-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-chart-line text-white text-2xl"></i>
+                    </div>
+                    <h4 class="font-bold text-lg mb-2">Our Impact</h4>
+                    <p class="text-gray-600">Helping businesses grow by reducing capital expenditure and increasing equipment utilization rates.</p>
+                </div>
+            </div>
+            
+            <div class="mt-12">
+                <h3 class="text-2xl font-bold text-gray-800 mb-6 text-center">Why Choose Rent It Africa?</h3>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="flex items-start">
+                        <div class="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center mr-4 mt-1">
+                            <i class="fas fa-check text-green-600"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-800 mb-1">Direct Connections</h4>
+                            <p class="text-gray-600">Connect directly with equipment owners or renters without intermediaries.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start">
+                        <div class="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center mr-4 mt-1">
+                            <i class="fas fa-check text-green-600"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-800 mb-1">Verified Listings</h4>
+                            <p class="text-gray-600">All equipment and owners are verified for safety and legitimacy.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start">
+                        <div class="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center mr-4 mt-1">
+                            <i class="fas fa-check text-green-600"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-800 mb-1">Market Transparency</h4>
+                            <p class="text-gray-600">Clear pricing and upfront rates to eliminate unnecessary negotiations.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start">
+                        <div class="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center mr-4 mt-1">
+                            <i class="fas fa-check text-green-600"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-800 mb-1">Load Matching</h4>
+                            <p class="text-gray-600">Unique return load system helps truckers find cargo for empty trips.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-12 text-center">
+                <a href="#contact" class="inline-block px-8 py-3 bg-green-600 text-white rounded-lg hover:bg-green-700 transition font-medium">
+                    <i class="fas fa-envelope mr-2"></i> Get In Touch With Us
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="max-w-6xl mx-auto px-4 py-12">
+        <h2 class="text-3xl font-bold text-center text-gray-800 mb-2">Contact Us</h2>
+        <p class="text-center text-gray-600 mb-8">Get in touch with Rent It Africa</p>
+        
+        <div class="grid md:grid-cols-2 gap-8">
+            <!-- Contact Information -->
+            <div class="bg-white border rounded-xl p-8 shadow-sm">
+                <h3 class="text-2xl font-bold text-gray-800 mb-6">Get In Touch</h3>
+                
+                <div class="space-y-4">
+                    <div class="flex items-start">
+                        <div class="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center mr-4 mt-1">
+                            <i class="fas fa-phone-alt text-green-600"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-800">Phone / WhatsApp</h4>
+                            <p class="text-gray-600">+27 60 363 3562</p>
+                            <a href="https://wa.me/27603633562" class="text-green-600 hover:text-green-700 text-sm">Click to chat on WhatsApp</a>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start">
+                        <div class="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center mr-4 mt-1">
+                            <i class="fas fa-envelope text-green-600"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-800">Email</h4>
+                            <p class="text-gray-600">info@rentitafrica.com</p>
+                            <a href="mailto:info@rentitafrica.com" class="text-green-600 hover:text-green-700 text-sm">Send us an email</a>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start">
+                        <div class="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center mr-4 mt-1">
+                            <i class="fab fa-facebook text-blue-600"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-800">Facebook</h4>
+                            <p class="text-gray-600">Rent It Africa Zimbabwe</p>
+                            <a href="https://www.facebook.com/profile.php?id=61568504405153" class="text-blue-600 hover:text-blue-700 text-sm">Visit our Facebook Page</a>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start">
+                        <div class="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center mr-4 mt-1">
+                            <i class="fas fa-map-marker-alt text-green-600"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-800">Service Area</h4>
+                            <p class="text-gray-600">Harare, Zimbabwe • Serving Southern Africa</p>
+                            <p class="text-sm text-gray-500">Online platform serving equipment owners and renters across the region</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mt-8 pt-6 border-t">
+                    <h4 class="font-semibold text-gray-800 mb-4">Connect With Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="https://wa.me/27603633562" class="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center hover:bg-green-200 transition">
+                            <i class="fab fa-whatsapp text-green-600"></i>
+                        </a>
+                        <a href="https://www.facebook.com/profile.php?id=61568504405153" class="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center hover:bg-blue-200 transition">
+                            <i class="fab fa-facebook-f text-blue-600"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Contact Form -->
+            <div class="bg-white border rounded-xl p-8 shadow-sm">
+                <h3 class="text-2xl font-bold text-gray-800 mb-6">Send us a Message</h3>
+                
+                <form id="contactForm" class="space-y-6">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block mb-2 font-medium text-gray-700">Your Name *</label>
+                            <input type="text" id="contactName" required class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500" placeholder="Your name">
+                        </div>
+                        <div>
+                            <label class="block mb-2 font-medium text-gray-700">Phone / WhatsApp *</label>
+                            <input type="text" id="contactPhone" required class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500" placeholder="Phone number">
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <label class="block mb-2 font-medium text-gray-700">Email Address</label>
+                        <input type="email" id="contactEmail" class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500" placeholder="your@email.com">
+                    </div>
+                    
+                    <div>
+                        <label class="block mb-2 font-medium text-gray-700">Subject *</label>
+                        <select id="contactSubject" required class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500">
+                            <option value="">Select a subject</option>
+                            <option value="Equipment Inquiry">Equipment Inquiry</option>
+                            <option value="Load Posting">Load Posting</option>
+                            <option value="Registration Help">Registration Help</option>
+                            <option value="Technical Support">Technical Support</option>
+                            <option value="Partnership">Partnership/Business Inquiry</option>
+                            <option value="Feedback">Feedback/Suggestions</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                    
+                    <div>
+                        <label class="block mb-2 font-medium text-gray-700">Message *</label>
+                        <textarea id="contactMessage" rows="4" required class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500" placeholder="How can we help you?"></textarea>
+                    </div>
+                    
+                    <button type="submit" class="w-full px-4 py-3 bg-green-600 text-white rounded-lg hover:bg-green-700 transition font-medium">
+                        <i class="fas fa-paper-plane mr-2"></i> Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 bg-green-600 rounded-full flex items-center justify-center mr-3">
+                            <span class="text-white font-bold">RIAfri</span>
+                        </div>
+                        <h2 class="text-xl font-bold">Rent It Africa</h2>
+                    </div>
+                    <p class="text-gray-400">Connecting equipment owners with renters across Africa. Find loads, rent machinery, and grow your business.</p>
+                </div>
+                
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#available-loads" class="text-gray-400 hover:text-green-400 transition">📦 Find Loads</a></li>
+                        <li><a href="#categories" class="text-gray-400 hover:text-green-400 transition">Browse Equipment</a></li>
+                        <li><a href="#list-equipment-form" class="text-gray-400 hover:text-green-400 transition">List Your Equipment</a></li>
+                        <li><a href="#return-loads-form" class="text-gray-400 hover:text-green-400 transition">Post a Load</a></li>
+                        <li><a href="#how-it-works" class="text-gray-400 hover:text-green-400 transition">How It Works</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Registration</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#owner-registration" class="text-gray-400 hover:text-green-400 transition">Register as Owner</a></li>
+                        <li><a href="#technician-registration" class="text-gray-400 hover:text-green-400 transition">Register as Technician</a></li>
+                        <li><a href="#list-equipment-form" class="text-gray-400 hover:text-green-400 transition">List Equipment</a></li>
+                        <li><a href="#return-loads-form" class="text-gray-400 hover:text-green-400 transition">Post Return Load</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Contact Info</h3>
+                    <ul class="space-y-2">
+                        <li class="flex items-start">
+                            <i class="fas fa-phone-alt mr-3 mt-1 text-green-400"></i>
+                            <span class="text-gray-400">+27 60 363 3562</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-envelope mr-3 mt-1 text-green-400"></i>
+                            <span class="text-gray-400">info@rentitafrica.com</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fab fa-facebook mr-3 mt-1 text-blue-400"></i>
+                            <span class="text-gray-400">Rent It Africa</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt mr-3 mt-1 text-green-400"></i>
+                            <span class="text-gray-400">Harare, Zimbabwe</span>
+                        </li>
+                    </ul>
+                    <div class="mt-4 flex space-x-2">
+                        <a href="https://wa.me/27603633562" class="flex-1 text-center px-4 py-2 bg-green-600 rounded-lg hover:bg-green-700 transition">
+                            <i class="fab fa-whatsapp mr-2"></i> WhatsApp
+                        </a>
+                        <a href="https://www.facebook.com/profile.php?id=61568504405153" class="flex-1 text-center px-4 py-2 bg-blue-600 rounded-lg hover:bg-blue-700 transition">
+                            <i class="fab fa-facebook mr-2"></i> Facebook
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 Rent It Africa. All rights reserved.</p>
+                <p class="text-sm mt-2">Connecting Africa's equipment rental marketplace</p>
+            </div>
+        </div>
+    </footer>
+
+<script>
+// Enhanced form functionality for Rent It Africa
+
+// 1. Equipment Owner Registration Form
+document.getElementById('ownerRegistrationForm')?.addEventListener('submit', async function(e) {
+    e.preventDefault();
+    
+    // Collect form data
+    const formData = {
+        ownerFullName: document.getElementById('ownerFullName').value,
+        ownerPassport: document.getElementById('ownerPassport').value,
+        ownerCompanyName: document.getElementById('ownerCompanyName').value,
+        ownerWhatsApp: document.getElementById('ownerWhatsApp').value,
+        ownerOtherPhone: document.getElementById('ownerOtherPhone').value,
+        ownerEmail: document.getElementById('ownerEmail').value,
+        businessType: document.getElementById('businessType').value,
+        ownerAddress: document.getElementById('ownerAddress').value,
+        
+        // Equipment data
+        equipment: [],
+        
+        // Documents & Insurance
+        licenceExpiry: document.getElementById('licenceExpiry').value,
+        insuranceType: document.getElementById('insuranceType').value,
+        insuranceExpiry: document.getElementById('insuranceExpiry').value,
+        gitInsurance: document.getElementById('gitInsurance').value,
+        
+        // File uploads (simulated)
+        equipmentPhotos: document.getElementById('equipmentPhotosInput').files.length,
+        registrationDocs: document.getElementById('registrationDocsInput').files.length,
+        insuranceDocs: document.getElementById('insuranceDocsInput').files.length,
+        
+        timestamp: new Date().toISOString()
+    };
+    
+    // Collect equipment data
+    const equipmentEntries = document.querySelectorAll('.equipment-entry');
+    equipmentEntries.forEach(entry => {
+        const equipment = {
+            equipmentType: entry.querySelector('[name="equipmentType"]')?.value,
+            equipmentDescription: entry.querySelector('[name="equipmentDescription"]')?.value,
+            equipmentModel: entry.querySelector('[name="equipmentModel"]')?.value,
+            regNumber: entry.querySelector('[name="regNumber"]')?.value,
+            serialNumber: entry.querySelector('[name="serialNumber"]')?.value,
+            fleetNumber: entry.querySelector('[name="fleetNumber"]')?.value,
+            manufactureYear: entry.querySelector('[name="manufactureYear"]')?.value
+        };
+        formData.equipment.push(equipment);
+    });
+    
+    // Show loading state
+    const submitBtn = this.querySelector('button[type="submit"]');
+    const originalText = submitBtn.innerHTML;
+    submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin mr-2"></i> Processing...';
+    submitBtn.disabled = true;
+    
+    try {
+        // Simulate API call
+        await new Promise(resolve => setTimeout(resolve, 1500));
+        
+        // Create comprehensive WhatsApp message
+        let whatsappMessage = `*🏢 NEW EQUIPMENT OWNER REGISTRATION*%0A%0A`;
+        
+        // Owner Information
+        whatsappMessage += `*👤 OWNER INFORMATION*%0A`;
+        whatsappMessage += `• Full Name: ${formData.ownerFullName}%0A`;
+        whatsappMessage += `• ID/Passport: ${formData.ownerPassport}%0A`;
+        whatsappMessage += `• Company: ${formData.ownerCompanyName || 'Not provided'}%0A`;
+        whatsappMessage += `• WhatsApp: ${formData.ownerWhatsApp}%0A`;
+        whatsappMessage += `• Other Phone: ${formData.ownerOtherPhone || 'Not provided'}%0A`;
+        whatsappMessage += `• Email: ${formData.ownerEmail || 'Not provided'}%0A`;
+        whatsappMessage += `• Business Type: ${formData.businessType}%0A`;
+        whatsappMessage += `• Address: ${formData.ownerAddress}%0A%0A`;
+        
+        // Equipment Details
+        whatsappMessage += `*🚚 EQUIPMENT DETAILS (${formData.equipment.length} item(s))*%0A`;
+        formData.equipment.forEach((equip, index) => {
+            whatsappMessage += `--- Equipment #${index + 1} ---%0A`;
+            whatsappMessage += `• Type: ${equip.equipmentType || 'Not specified'}%0A`;
+            whatsappMessage += `• Description: ${equip.equipmentDescription || 'Not specified'}%0A`;
+            whatsappMessage += `• Make/Model: ${equip.equipmentModel || 'Not specified'}%0A`;
+            whatsappMessage += `• Reg Number: ${equip.regNumber || 'Not specified'}%0A`;
+            whatsappMessage += `• Serial/Chassis: ${equip.serialNumber || 'Not specified'}%0A`;
+            whatsappMessage += `• Fleet Number: ${equip.fleetNumber || 'Not specified'}%0A`;
+            whatsappMessage += `• Year: ${equip.manufactureYear || 'Not specified'}%0A`;
+        });
+        
+        // Documents & Insurance
+        whatsappMessage += `%0A*📄 DOCUMENTS & INSURANCE*%0A`;
+        whatsappMessage += `• Licence Expiry: ${formData.licenceExpiry || 'Not specified'}%0A`;
+        whatsappMessage += `• Insurance Type: ${formData.insuranceType}%0A`;
+        whatsappMessage += `• Insurance Expiry: ${formData.insuranceExpiry || 'Not specified'}%0A`;
+        whatsappMessage += `• GIT Insurance: ${formData.gitInsurance}%0A`;
+        whatsappMessage += `• Photos Uploaded: ${formData.equipmentPhotos} file(s)%0A`;
+        whatsappMessage += `• Registration Docs: ${formData.registrationDocs} file(s)%0A`;
+        whatsappMessage += `• Insurance Docs: ${formData.insuranceDocs} file(s)%0A%0A`;
+        
+        // Submission details
+        whatsappMessage += `*📋 SUBMISSION DETAILS*%0A`;
+        whatsappMessage += `• Submitted: ${new Date().toLocaleString()}%0A`;
+        whatsappMessage += `• Form: Owner Registration%0A`;
+        
+        // Open WhatsApp
+        window.open(`https://wa.me/27603633562?text=${whatsappMessage}`, '_blank');
+        
+        // Show success message
+        showNotification('✅ Owner registration submitted successfully! We will contact you within 24 hours.', 'success');
+        
+        // Reset form
+        this.reset();
+        
+        // Reset equipment list to just one entry
+        const equipmentList = document.getElementById('equipmentList');
+        const firstEntry = equipmentList.querySelector('.equipment-entry');
+        equipmentList.innerHTML = '';
+        equipmentList.appendChild(firstEntry);
+        
+    } catch (error) {
+        showNotification('❌ Error submitting form. Please try again or contact us directly.', 'error');
+    } finally {
+        // Restore button
+        submitBtn.innerHTML = originalText;
+        submitBtn.disabled = false;
+    }
+});
+
+// 2. Technician Registration Form
+document.getElementById('technicianRegistrationForm')?.addEventListener('submit', async function(e) {
+    e.preventDefault();
+    
+    // Collect selected skills
+    const selectedSkills = Array.from(document.querySelectorAll('input[name="skills"]:checked'))
+        .map(cb => cb.value);
+    
+    // Collect selected tools
+    const selectedTools = Array.from(document.querySelectorAll('input[name="tools"]:checked'))
+        .map(cb => cb.value);
+    
+    // Get selected equipment types
+    const selectedEquipmentTypes = Array.from(document.getElementById('equipmentTypes').selectedOptions)
+        .map(option => option.value);
+    
+    const formData = {
+        techFullName: document.getElementById('techFullName').value,
+        techPassport: document.getElementById('techPassport').value,
+        techCompanyName: document.getElementById('techCompanyName').value,
+        techContact: document.getElementById('techContact').value,
+        techEmail: document.getElementById('techEmail').value,
+        serviceType: document.getElementById('serviceType').value,
+        techAddress: document.getElementById('techAddress').value,
+        primarySpecialization: document.getElementById('primarySpecialization').value,
+        skills: selectedSkills,
+        equipmentTypes: selectedEquipmentTypes,
+        specializedBrands: document.getElementById('specializedBrands').value,
+        AreaOfSpecialization: document.getElementById('AreaOfSpecialization').value,
+        yearsExperience: document.getElementById('yearsExperience').value,
+        certifications: document.getElementById('certifications').value,
+        previousExperience: document.getElementById('previousExperience').value,
+        serviceRate: document.getElementById('serviceRate').value,
+        rateAmount: document.getElementById('rateAmount').value,
+        techAvailability: document.getElementById('techAvailability').value,
+        responseTime: document.getElementById('responseTime').value,
+        serviceDescription: document.getElementById('serviceDescription').value,
+        serviceVehicle: document.getElementById('serviceVehicle').value,
+        tools: selectedTools,
+        
+        // File uploads
+        certificationDocs: document.getElementById('certificationDocsInput').files.length,
+        portfolioPhotos: document.getElementById('portfolioPhotosInput').files.length,
+        
+        timestamp: new Date().toISOString()
+    };
+    
+    // Show loading state
+    const submitBtn = this.querySelector('button[type="submit"]');
+    const originalText = submitBtn.innerHTML;
+    submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin mr-2"></i> Processing...';
+    submitBtn.disabled = true;
+    
+    try {
+        // Simulate API call
+        await new Promise(resolve => setTimeout(resolve, 1500));
+        
+        // Create comprehensive WhatsApp message
+        let whatsappMessage = `*🔧 NEW TECHNICIAN REGISTRATION*%0A%0A`;
+        
+        // Technician Information
+        whatsappMessage += `*👤 TECHNICIAN INFORMATION*%0A`;
+        whatsappMessage += `• Full Name: ${formData.techFullName}%0A`;
+        whatsappMessage += `• ID/Passport: ${formData.techPassport}%0A`;
+        whatsappMessage += `• Company: ${formData.techCompanyName || 'Not provided'}%0A`;
+        whatsappMessage += `• Contact: ${formData.techContact}%0A`;
+        whatsappMessage += `• Email: ${formData.techEmail || 'Not provided'}%0A`;
+        whatsappMessage += `• Service Type: ${formData.serviceType}%0A`;
+        whatsappMessage += `• Address/Service Area: ${formData.techAddress}%0A%0A`;
+        
+        // Specializations & Skills
+        whatsappMessage += `*🛠️ SPECIALIZATIONS & SKILLS*%0A`;
+        whatsappMessage += `• Primary Specialization: ${formData.primarySpecialization}%0A`;
+        whatsappMessage += `• Skills: ${formData.skills.length > 0 ? formData.skills.join(', ') : 'None selected'}%0A`;
+        whatsappMessage += `• Equipment Types: ${formData.equipmentTypes.length > 0 ? formData.equipmentTypes.join(', ') : 'None selected'}%0A`;
+        whatsappMessage += `• Specialized Brands: ${formData.specializedBrands || 'Not specified'}%0A`;
+        if (formData.AreaOfSpecialization) {
+            whatsappMessage += `• Other Services: ${formData.AreaOfSpecialization}%0A`;
+        }
+        
+        // Experience & Qualifications
+        whatsappMessage += `%0A*📚 EXPERIENCE & QUALIFICATIONS*%0A`;
+        whatsappMessage += `• Years of Experience: ${formData.yearsExperience}%0A`;
+        whatsappMessage += `• Certifications: ${formData.certifications || 'Not specified'}%0A`;
+        if (formData.previousExperience) {
+            whatsappMessage += `• Previous Experience: ${formData.previousExperience}%0A`;
+        }
+        
+        // Service Details
+        whatsappMessage += `%0A*💼 SERVICE DETAILS*%0A`;
+        whatsappMessage += `• Service Rate: ${formData.serviceRate}${formData.rateAmount ? ' ($' + formData.rateAmount + ')' : ''}%0A`;
+        whatsappMessage += `• Availability: ${formData.techAvailability}%0A`;
+        whatsappMessage += `• Response Time: ${formData.responseTime}%0A`;
+        if (formData.serviceDescription) {
+            whatsappMessage += `• Service Description: ${formData.serviceDescription}%0A`;
+        }
+        whatsappMessage += `• Service Vehicle: ${formData.serviceVehicle}%0A`;
+        whatsappMessage += `• Tools/Equipment: ${formData.tools.length > 0 ? formData.tools.join(', ') : 'None selected'}%0A`;
+        
+        // Documents
+        whatsappMessage += `%0A*📄 DOCUMENTS & PORTFOLIO*%0A`;
+        whatsappMessage += `• Certification Docs: ${formData.certificationDocs} file(s)%0A`;
+        whatsappMessage += `• Portfolio Photos: ${formData.portfolioPhotos} file(s)%0A%0A`;
+        
+        // Submission details
+        whatsappMessage += `*📋 SUBMISSION DETAILS*%0A`;
+        whatsappMessage += `• Submitted: ${new Date().toLocaleString()}%0A`;
+        whatsappMessage += `• Form: Technician Registration%0A`;
+        
+        // Open WhatsApp
+        window.open(`https://wa.me/27603633562?text=${whatsappMessage}`, '_blank');
+        
+        // Show success message
+        showNotification('✅ Technician registration submitted successfully! We will review your application within 48 hours.', 'success');
+        
+        // Reset form
+        this.reset();
+        
+    } catch (error) {
+        showNotification('❌ Error submitting form. Please try again or contact us directly.', 'error');
+    } finally {
+        // Restore button
+        submitBtn.innerHTML = originalText;
+        submitBtn.disabled = false;
+    }
+});
+
+// 3. List Equipment Form
+document.getElementById('equipmentForm')?.addEventListener('submit', async function(e) {
+    e.preventDefault();
+    
+    // Collect selected delivery options
+    const deliveryOptions = Array.from(document.querySelectorAll('input[name="listDelivery"]:checked'))
+        .map(cb => cb.value);
+    
+    const formData = {
+        listOwnerName: document.getElementById('listOwnerName').value,
+        listCompanyName: document.getElementById('listCompanyName').value,
+        listOwnerPhone: document.getElementById('listOwnerPhone').value,
+        listOwnerPassport: document.getElementById('listOwnerPassport').value,
+        listEquipmentCategory: document.getElementById('listEquipmentCategory').value,
+        listEquipmentTitle: document.getElementById('listEquipmentTitle').value,
+        listLocation: document.getElementById('listLocation').value,
+        listDailyRate: document.getElementById('listDailyRate').value,
+        listMinRental: document.getElementById('listMinRental').value,
+        listOperator: document.getElementById('listOperator').value,
+        listDeposit: document.getElementById('listDeposit').value,
+        listInsurance: document.getElementById('listInsurance').value,
+        listDelivery: deliveryOptions,
+        listEquipmentDescription: document.getElementById('listEquipmentDescription').value,
+        equipmentPhotos: document.getElementById('listEquipmentPhotos').files.length,
+        
+        timestamp: new Date().toISOString()
+    };
+    
+    // Show loading state
+    const submitBtn = this.querySelector('button[type="submit"]');
+    const originalText = submitBtn.innerHTML;
+    submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin mr-2"></i> Processing...';
+    submitBtn.disabled = true;
+    
+    try {
+        // Simulate API call
+        await new Promise(resolve => setTimeout(resolve, 1500));
+        
+        // Create comprehensive WhatsApp message
+        let whatsappMessage = `*🚀 NEW EQUIPMENT LISTING*%0A%0A`;
+        
+        // Owner Information
+        whatsappMessage += `*👤 LISTING OWNER*%0A`;
+        whatsappMessage += `• Name: ${formData.listOwnerName}%0A`;
+        whatsappMessage += `• ID/Passport: ${formData.listOwnerPassport}%0A`;
+        whatsappMessage += `• Company: ${formData.listCompanyName || 'Not provided'}%0A`;
+        whatsappMessage += `• Contact: ${formData.listOwnerPhone}%0A%0A`;
+        
+        // Equipment Details
+        whatsappMessage += `*🚚 EQUIPMENT DETAILS*%0A`;
+        whatsappMessage += `• Equipment Title: ${formData.listEquipmentTitle}%0A`;
+        whatsappMessage += `• Category: ${formData.listEquipmentCategory}%0A`;
+        whatsappMessage += `• Location: ${formData.listLocation}%0A`;
+        whatsappMessage += `• Daily Rate: $${formData.listDailyRate || 'Not specified'}%0A`;
+        whatsappMessage += `• Min Rental Period: ${formData.listMinRental}%0A`;
+        whatsappMessage += `• Operator: ${formData.listOperator}%0A`;
+        whatsappMessage += `• Security Deposit: ${formData.listDeposit ? '$' + formData.listDeposit : 'Not specified'}%0A`;
+        whatsappMessage += `• Insurance: ${formData.listInsurance}%0A`;
+        whatsappMessage += `• Delivery Options: ${formData.listDelivery.join(', ')}%0A`;
+        
+        // Equipment Description
+        if (formData.listEquipmentDescription) {
+            whatsappMessage += `%0A*📝 DESCRIPTION*%0A`;
+            whatsappMessage += `${formData.listEquipmentDescription}%0A`;
+        }
+        
+        // Photos
+        whatsappMessage += `%0A*📸 PHOTOS*%0A`;
+        whatsappMessage += `• Photos Uploaded: ${formData.equipmentPhotos} file(s)%0A%0A`;
+        
+        // Submission details
+        whatsappMessage += `*📋 SUBMISSION DETAILS*%0A`;
+        whatsappMessage += `• Submitted: ${new Date().toLocaleString()}%0A`;
+        whatsappMessage += `• Form: Equipment Listing%0A`;
+        
+        // Open WhatsApp
+        window.open(`https://wa.me/27603633562?text=${whatsappMessage}`, '_blank');
+        
+        // Show success message
+        showNotification('✅ Equipment listing submitted successfully! It will appear on the site after verification.', 'success');
+        
+        // Reset form
+        this.reset();
+        
+    } catch (error) {
+        showNotification('❌ Error submitting form. Please try again or contact us directly.', 'error');
+    } finally {
+        // Restore button
+        submitBtn.innerHTML = originalText;
+        submitBtn.disabled = false;
+    }
+});
+
+// 4. Load Posting Form (Return Loads)
+document.getElementById('returnForm')?.addEventListener('submit', async function(e) {
+    e.preventDefault();
+    
+    const formData = {
+        loadName: document.getElementById('loadName').value,
+        loadCompanyName: document.getElementById('loadCompanyName').value,
+        loadPhone: document.getElementById('loadPhone').value,
+        loadRole: document.getElementById('loadRole').value,
+        loadOrigin: document.getElementById('loadOrigin').value,
+        loadDestination: document.getElementById('loadDestination').value,
+        loadDate: document.getElementById('loadDate').value,
+        loadDetails: document.getElementById('loadDetails').value,
+        
+        timestamp: new Date().toISOString()
+    };
+    
+    // Show loading state
+    const submitBtn = this.querySelector('button[type="submit"]');
+    const originalText = submitBtn.innerHTML;
+    submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin mr-2"></i> Sending...';
+    submitBtn.disabled = true;
+    
+    try {
+        // Simulate delay
+        await new Promise(resolve => setTimeout(resolve, 1000));
+        
+        // Create comprehensive WhatsApp message
+        let whatsappMessage = `*📦 NEW LOAD POSTING*%0A%0A`;
+        
+        // Posting Information
+        whatsappMessage += `*👤 POSTER INFORMATION*%0A`;
+        whatsappMessage += `• Name: ${formData.loadName}%0A`;
+        whatsappMessage += `• Role: ${formData.loadRole}%0A`;
+        whatsappMessage += `• Company: ${formData.loadCompanyName || 'Not provided'}%0A`;
+        whatsappMessage += `• Contact: ${formData.loadPhone}%0A%0A`;
+        
+        // Load Details
+        whatsappMessage += `*📍 LOAD DETAILS*%0A`;
+        whatsappMessage += `• Origin: ${formData.loadOrigin}%0A`;
+        whatsappMessage += `• Destination: ${formData.loadDestination}%0A`;
+        whatsappMessage += `• Date: ${formData.loadDate}%0A%0A`;
+        
+        // Load Description
+        if (formData.loadDetails) {
+            whatsappMessage += `*📝 LOAD DESCRIPTION*%0A`;
+            whatsappMessage += `${formData.loadDetails}%0A%0A`;
+        }
+        
+        // Submission details
+        whatsappMessage += `*📋 SUBMISSION DETAILS*%0A`;
+        whatsappMessage += `• Submitted: ${new Date().toLocaleString()}%0A`;
+        whatsappMessage += `• Form: Load Posting%0A`;
+        
+        // Open WhatsApp
+        window.open(`https://wa.me/27603633562?text=${whatsappMessage}`, '_blank');
+        
+        // Show success message
+        showNotification('✅ Load posted successfully! The details have been sent via WhatsApp.', 'success');
+        
+        // Reset form
+        this.reset();
+        
+    } catch (error) {
+        showNotification('❌ Error posting load. Please try again or contact us directly.', 'error');
+    } finally {
+        // Restore button
+        submitBtn.innerHTML = originalText;
+        submitBtn.disabled = false;
+    }
+});
+
+// 5. Contact Form
+document.getElementById('contactForm')?.addEventListener('submit', async function(e) {
+    e.preventDefault();
+    
+    const formData = {
+        contactName: document.getElementById('contactName').value,
+        contactPhone: document.getElementById('contactPhone').value,
+        contactEmail: document.getElementById('contactEmail').value,
+        contactSubject: document.getElementById('contactSubject').value,
+        contactMessage: document.getElementById('contactMessage').value,
+        
+        timestamp: new Date().toISOString()
+    };
+    
+    // Show loading state
+    const submitBtn = this.querySelector('button[type="submit"]');
+    const originalText = submitBtn.innerHTML;
+    submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin mr-2"></i> Sending...';
+    submitBtn.disabled = true;
+    
+    try {
+        // Simulate API call
+        await new Promise(resolve => setTimeout(resolve, 1500));
+        
+        // Create comprehensive WhatsApp message
+        let whatsappMessage = `*📞 NEW CONTACT MESSAGE*%0A%0A`;
+        
+        // Contact Information
+        whatsappMessage += `*👤 CONTACT INFORMATION*%0A`;
+        whatsappMessage += `• Name: ${formData.contactName}%0A`;
+        whatsappMessage += `• Phone: ${formData.contactPhone}%0A`;
+        whatsappMessage += `• Email: ${formData.contactEmail || 'Not provided'}%0A`;
+        whatsappMessage += `• Subject: ${formData.contactSubject}%0A%0A`;
+        
+        // Message
+        whatsappMessage += `*💬 MESSAGE*%0A`;
+        whatsappMessage += `${formData.contactMessage}%0A%0A`;
+        
+        // Submission details
+        whatsappMessage += `*📋 SUBMISSION DETAILS*%0A`;
+        whatsappMessage += `• Submitted: ${new Date().toLocaleString()}%0A`;
+        whatsappMessage += `• Form: Contact Form%0A`;
+        
+        // Open WhatsApp
+        window.open(`https://wa.me/27603633562?text=${whatsappMessage}`, '_blank');
+        
+        // Show success message
+        showNotification('✅ Message sent successfully! We will respond within 24 hours.', 'success');
+        
+        // Reset form
+        this.reset();
+        
+    } catch (error) {
+        showNotification('❌ Error sending message. Please try again or contact us directly.', 'error');
+    } finally {
+        // Restore button
+        submitBtn.innerHTML = originalText;
+        submitBtn.disabled = false;
+    }
+});
+
+// Notification function
+function showNotification(message, type = 'success') {
+    // Remove existing notification
+    const existingNotification = document.querySelector('.custom-notification');
+    if (existingNotification) {
+        existingNotification.remove();
+    }
+    
+    // Create notification element
+    const notification = document.createElement('div');
+    notification.className = `custom-notification fixed top-4 right-4 z-50 px-6 py-4 rounded-lg shadow-lg transform transition-all duration-300 ${
+        type === 'success' ? 'bg-green-500 text-white' : 'bg-red-500 text-white'
+    }`;
+    notification.innerHTML = `
+        <div class="flex items-center">
+            ${type === 'success' ? '<i class="fas fa-check-circle mr-3"></i>' : '<i class="fas fa-exclamation-circle mr-3"></i>'}
+            <span>${message}</span>
+        </div>
+    `;
+    
+    // Add to page
+    document.body.appendChild(notification);
+    
+    // Show notification
+    setTimeout(() => {
+        notification.style.opacity = '1';
+        notification.style.transform = 'translateY(0)';
+    }, 10);
+    
+    // Auto remove after 5 seconds
+    setTimeout(() => {
+        notification.style.opacity = '0';
+        notification.style.transform = 'translateY(-20px)';
+        setTimeout(() => {
+            notification.remove();
+        }, 300);
+    }, 5000);
+}
+
+// Add equipment button functionality
+let equipmentCount = 1;
+document.getElementById('addEquipment')?.addEventListener('click', function() {
+    equipmentCount++;
+    const equipmentList = document.getElementById('equipmentList');
+    const newEntry = document.createElement('div');
+    newEntry.className = 'equipment-entry border-b pb-6 mb-6';
+    newEntry.innerHTML = `
+        <h4 class="font-semibold text-lg mb-4">Equipment #${equipmentCount}</h4>
+        <div class="grid md:grid-cols-2 gap-6">
+            <div>
+                <label class="block mb-2 font-medium text-gray-700">Equipment Type *</label>
+                <select name="equipmentType" required class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500">
+                    <option value="">Select type</option>
+                    <option value="Truck">Truck</option>
+                    <option value="Trailer">Trailer</option>
+                    <option value="Yellow Machine / Construction">Yellow Machine / Construction</option>
+                    <option value="Agric Machine">Agric Machine</option>
+                    <option value="Recreational">Recreational / Caravan / Luggage Trailer / Boat</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+            <div>
+                <label class="block mb-2 font-medium text-gray-700">Description *</label>
+                <input type="text" name="equipmentDescription" required class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500" placeholder="e.g., Rigid (5t), Tractor (450hp), TLB, Generator (10KVa), Plough (4 disc)">
+            </div>
+            <div>
+                <label class="block mb-2 font-medium text-gray-700">Make & Model *</label>
+                <input type="text" name="equipmentModel" required class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500" placeholder="e.g., M-Benz Actros 3344, Claas,">
+            </div>
+        </div>
+        <div class="grid md:grid-cols-2 gap-6 mt-4">
+            <div>
+                <label class="block mb-2 font-medium text-gray-700">Registration Number *</label>
+                <input type="text" name="regNumber" required class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500" placeholder="e.g., ABC1234">
+            </div>
+            <div>
+                <label class="block mb-2 font-medium text-gray-700">Serial/Chassis Number</label>
+                <input type="text" name="serialNumber" class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500">
+            </div>
+        </div>
+        <div class="grid md:grid-cols-2 gap-6 mt-4">
+            <div>
+                <label class="block mb-2 font-medium text-gray-700">Fleet Number (if applicable)</label>
+                <input type="text" name="fleetNumber" class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500" placeholder="eg Truck No H0010, Trailer No T023">
+            </div>
+            <div>
+                <label class="block mb-2 font-medium text-gray-700">Year of Manufacture</label>
+                <input type="number" name="manufactureYear" class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500" min="1990" max="2025">
+            </div>
+        </div>
+        <button type="button" class="mt-4 px-4 py-2 bg-red-100 text-red-700 rounded-lg hover:bg-red-200 transition remove-equipment">
+            Remove This Equipment
+        </button>
+    `;
+    equipmentList.appendChild(newEntry);
+    
+    // Add remove functionality
+    newEntry.querySelector('.remove-equipment').addEventListener('click', function() {
+        equipmentList.removeChild(newEntry);
+        equipmentCount--;
+        // Renumber remaining equipment
+        const entries = equipmentList.querySelectorAll('.equipment-entry');
+        entries.forEach((entry, index) => {
+            entry.querySelector('h4').textContent = `Equipment #${index + 1}`;
+        });
+    });
+});
+
+// File upload button handlers
+document.getElementById('selectEquipmentPhotos')?.addEventListener('click', function() {
+    document.getElementById('equipmentPhotosInput').click();
+});
+
+document.getElementById('selectRegistrationDocs')?.addEventListener('click', function() {
+    document.getElementById('registrationDocsInput').click();
+});
+
+document.getElementById('selectInsuranceDocs')?.addEventListener('click', function() {
+    document.getElementById('insuranceDocsInput').click();
+});
+
+document.getElementById('selectCertificationDocs')?.addEventListener('click', function() {
+    document.getElementById('certificationDocsInput').click();
+});
+
+document.getElementById('selectPortfolioPhotos')?.addEventListener('click', function() {
+    document.getElementById('portfolioPhotosInput').click();
+});
+
+document.getElementById('selectListEquipmentPhotos')?.addEventListener('click', function() {
+    document.getElementById('listEquipmentPhotos').click();
+});
+
+// Display file names when selected
+document.querySelectorAll('input[type="file"]').forEach(input => {
+    input.addEventListener('change', function() {
+        const button = this.previousElementSibling?.querySelector('button');
+        if (button && this.files.length > 0) {
+            if (this.files.length === 1) {
+                button.textContent = `1 file selected`;
+            } else {
+                button.textContent = `${this.files.length} files selected`;
+            }
+        }
+    });
+});
+
+// Set minimum date for load date to today
+const loadDateInput = document.getElementById('loadDate');
+if (loadDateInput) {
+    const today = new Date().toISOString().split('T')[0];
+    loadDateInput.min = today;
+    loadDateInput.value = today;
+}
+
+// Add style for notification
+const style = document.createElement('style');
+style.textContent = `
+    .custom-notification {
+        opacity: 0;
+        transform: translateY(-20px);
+        max-width: 400px;
+        z-index: 9999;
+    }
+`;
+document.head.appendChild(style);
+
+// Initialize forms with default values
+document.addEventListener('DOMContentLoaded', function() {
+    // Set insurance expiry to 1 year from now
+    const insuranceExpiry = document.getElementById('insuranceExpiry');
+    if (insuranceExpiry) {
+        const nextYear = new Date();
+        nextYear.setFullYear(nextYear.getFullYear() + 1);
+        insuranceExpiry.value = nextYear.toISOString().split('T')[0];
+    }
+    
+    // Set licence expiry to 1 year from now
+    const licenceExpiry = document.getElementById('licenceExpiry');
+    if (licenceExpiry) {
+        const nextYear = new Date();
+        nextYear.setFullYear(nextYear.getFullYear() + 1);
+        licenceExpiry.value = nextYear.toISOString().split('T')[0];
+    }
+});
+</script>
+<!-- Add before closing body tag -->
+<div id="cookieConsent" class="fixed bottom-0 left-0 right-0 bg-gray-800 text-white p-4 z-50 hidden">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between">
+        <p class="mb-4 md:mb-0">We use cookies to improve your experience. By continuing, you agree to our use of cookies.</p>
+        <div class="flex space-x-4">
+            <button id="acceptCookies" class="px-4 py-2 bg-green-600 rounded hover:bg-green-700">Accept</button>
+            <button id="declineCookies" class="px-4 py-2 bg-gray-700 rounded hover:bg-gray-600">Decline</button>
+        </div>
+    </div>
+</div>
+
+<script>
+// Cookie consent logic
+if (!localStorage.getItem('cookiesAccepted')) {
+    document.getElementById('cookieConsent').classList.remove('hidden');
+}
+
+document.getElementById('acceptCookies').addEventListener('click', function() {
+    localStorage.setItem('cookiesAccepted', 'true');
+    document.getElementById('cookieConsent').classList.add('hidden');
+});
+
+document.getElementById('declineCookies').addEventListener('click', function() {
+    document.getElementById('cookieConsent').classList.add('hidden');
+});
+</script>
+<script>
+  async function loadAvailableLoads() {
+    try {
+      const res = await fetch("http://localhost:5000/api/loads");
+      const loads = await res.json();
+      const container = document.getElementById("loadsContainer");
+      container.innerHTML = "";
+      loads.forEach(load => {
+        container.innerHTML += `
+          <tr class="border-t">
+            <td class="p-2">${load.origin}</td>
+            <td class="p-2">${load.destination}</td>
+            <td class="p-2">${load.truck_required}</td>
+            <td class="p-2">$${load.rate_usd}</td>
+          </tr>
+        `;
+      });
+    } catch (err) {
+      console.error("Could not fetch loads:", err);
+    }
+  }
+
+  async function loadEquipment() {
+    try {
+      const res = await fetch("http://localhost:5000/api/equipment");
+      const equipment = await res.json();
+      const container = document.getElementById("equipmentContainer");
+      container.innerHTML = "";
+      equipment.forEach(eq => {
+        container.innerHTML += `
+          <div class="bg-white border rounded-xl shadow-sm p-4">
+            <h3 class="font-semibold text-lg mb-2">${eq.name}</h3>
+            <p class="text-gray-600 mb-2">${eq.description}</p>
+            <p class="text-sm text-gray-500">Capacity: ${eq.capacity || "N/A"}</p>
+            <p class="text-sm text-gray-500">Location: ${eq.location}</p>
+            <p class="text-sm text-green-600">Status: ${eq.status}</p>
+          </div>
+        `;
+      });
+    } catch (err) {
+      console.error("Could not fetch equipment:", err);
+    }
+  }
+
+  window.onload = () => {
+    loadAvailableLoads();
+    loadEquipment();
+  };
+</script>
+</body>
+</html>
